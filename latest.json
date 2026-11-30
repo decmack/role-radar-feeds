@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T15:51:05+00:00",
+ "generatedAt": "2026-11-30T21:40:18+00:00",
  "sydneyDate": "2026-12-01",
  "baseline": false,
  "feedsOk": 39,
  "feedsTotal": 39,
- "newCount": 11,
+ "newCount": 0,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -73,7 +73,7 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 82,
+   "total": 83,
    "australia": 26
   },
   "Silicon Quantum Computing": {
@@ -93,12 +93,12 @@
   },
   "Airbnb": {
    "status": "ok",
-   "total": 198,
+   "total": 194,
    "australia": 5
   },
   "Stripe": {
    "status": "ok",
-   "total": 771,
+   "total": 766,
    "australia": 21
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 182,
+   "total": 183,
    "australia": 17
   },
   "Haast": {
@@ -118,27 +118,27 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 331,
+   "total": 332,
    "australia": 13
   },
   "Nebius": {
    "status": "ok",
-   "total": 346,
+   "total": 343,
    "australia": 4
   },
   "Cursor (Anysphere)": {
    "status": "ok",
-   "total": 86,
+   "total": 85,
    "australia": 9
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2596,
-   "australia": 71
+   "total": 2605,
+   "australia": 70
   },
   "Cognition": {
    "status": "ok",
-   "total": 120,
+   "total": 119,
    "australia": 6
   },
   "Neara": {
@@ -202,85 +202,7 @@
    "australia": 0
   }
  },
- "newRoles": [
-  {
-   "company": "Macquarie Technology Group",
-   "id": "617d0606-8710-4bab-bee6-60a81ce06969",
-   "title": "Business Development Manager",
-   "location": "2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/617d0606-8710-4bab-bee6-60a81ce06969"
-  },
-  {
-   "company": "Macquarie Technology Group",
-   "id": "b031c9ff-587f-4f6a-8473-7f7abf770eb1",
-   "title": "Solutions Architect",
-   "location": "2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/b031c9ff-587f-4f6a-8473-7f7abf770eb1"
-  },
-  {
-   "company": "Firmus",
-   "id": "5460680008",
-   "title": "Project Manager ",
-   "location": "Launceston, Tasmania, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5460680008"
-  },
-  {
-   "company": "Xero",
-   "id": "17b85baf-db29-4a15-b9d9-7f0decc193ce",
-   "title": "Senior Manager, Government Relations & Public Policy, ANZ",
-   "location": "AU: Sydney (45 Clarence St) | AU: Melbourne: (260 Burwood Rd) | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/17b85baf-db29-4a15-b9d9-7f0decc193ce"
-  },
-  {
-   "company": "Xero",
-   "id": "24e3efcc-2c26-468a-9c03-f44ad0356037",
-   "title": "Senior Manager, Government Relations & Public Policy, ANZ",
-   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/24e3efcc-2c26-468a-9c03-f44ad0356037"
-  },
-  {
-   "company": "Xero",
-   "id": "d315f9c5-71d5-4b2c-9de4-eec0cbb15947",
-   "title": "Principal Engineer - Payments Products & Experiences",
-   "location": "AU: Sydney (45 Clarence St) | AU: Melbourne: (260 Burwood Rd) | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/d315f9c5-71d5-4b2c-9de4-eec0cbb15947"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5281261007",
-   "title": "Production Supervisor (Electrical) ",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281261007?gh_jid=5281261007"
-  },
-  {
-   "company": "Neara",
-   "id": "0b791758-ddc2-4517-9470-1b67e6ddd4c4",
-   "title": "Senior HR Business Partner",
-   "location": "Sydney | Sydney | NSW | Australia",
-   "url": "https://jobs.ashbyhq.com/neara/0b791758-ddc2-4517-9470-1b67e6ddd4c4"
-  },
-  {
-   "company": "Quantium",
-   "id": "4007545201",
-   "title": "Executive Manager, Applied AI",
-   "location": "Sydney, Melbourne, Brisbane",
-   "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4007545201"
-  },
-  {
-   "company": "Quantium",
-   "id": "4005598201",
-   "title": "Lead AI & Data Scientist",
-   "location": "Sydney, Melbourne, Brisbane",
-   "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4005598201"
-  },
-  {
-   "company": "Quantium",
-   "id": "4007658201",
-   "title": "Senior AI Engineer",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4007658201"
-  }
- ],
+ "newRoles": [],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -677,7 +599,6 @@
    "5286595007",
    "5286928007",
    "5288663007",
-   "5288672007",
    "5290454007",
    "5292048007",
    "5294105007",
