@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T22:54:11+00:00",
+ "generatedAt": "2026-12-02T06:08:15+00:00",
  "sydneyDate": "2026-12-02",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 8,
+ "newCount": 7,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -33,8 +33,8 @@
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
-   "total": 25,
-   "australia": 8
+   "total": 23,
+   "australia": 6
   },
   "Harrison.ai": {
    "status": "ok",
@@ -43,8 +43,8 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 33,
-   "australia": 2
+   "total": 34,
+   "australia": 3
   },
   "PEXA": {
    "status": "ok",
@@ -53,7 +53,7 @@
   },
   "Firmus": {
    "status": "ok",
-   "total": 66,
+   "total": 65,
    "australia": 27
   },
   "First Focus": {
@@ -68,13 +68,13 @@
   },
   "Immutable": {
    "status": "ok",
-   "total": 3,
-   "australia": 2
+   "total": 4,
+   "australia": 3
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 83,
-   "australia": 26
+   "total": 82,
+   "australia": 25
   },
   "Silicon Quantum Computing": {
    "status": "ok",
@@ -88,12 +88,12 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 110,
-   "australia": 31
+   "total": 106,
+   "australia": 30
   },
   "Airbnb": {
    "status": "ok",
-   "total": 190,
+   "total": 188,
    "australia": 4
   },
   "Stripe": {
@@ -103,27 +103,27 @@
   },
   "DoorDash": {
    "status": "ok",
-   "total": 17,
+   "total": 18,
    "australia": 12
   },
   "Block": {
    "status": "ok",
-   "total": 182,
+   "total": 180,
    "australia": 18
   },
   "Haast": {
    "status": "ok",
-   "total": 5,
+   "total": 4,
    "australia": 1
   },
   "Legora": {
    "status": "ok",
-   "total": 336,
-   "australia": 13
+   "total": 335,
+   "australia": 12
   },
   "Nebius": {
    "status": "ok",
-   "total": 343,
+   "total": 344,
    "australia": 4
   },
   "Cursor (Anysphere)": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2628,
-   "australia": 69
+   "total": 2621,
+   "australia": 70
   },
   "Cognition": {
    "status": "ok",
-   "total": 119,
+   "total": 118,
    "australia": 6
   },
   "Neara": {
@@ -167,8 +167,8 @@
   },
   "Tyro Payments": {
    "status": "ok",
-   "total": 6,
-   "australia": 5
+   "total": 8,
+   "australia": 7
   },
   "Nuix": {
    "status": "ok",
@@ -182,7 +182,7 @@
   },
   "Pet Circle": {
    "status": "ok",
-   "total": 6,
+   "total": 7,
    "australia": 3
   },
   "Koala": {
@@ -203,60 +203,53 @@
  },
  "newRoles": [
   {
-   "company": "Firmus",
-   "id": "5433833008",
-   "title": "Storage Engineer, AI Cluster Commissioning",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5433833008"
+   "company": "SiteMinder",
+   "id": "a215f46a-2a5a-4bf2-88e6-646547aaba59",
+   "title": "Technical Program Manager",
+   "location": "Sydney | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/SiteMinder/a215f46a-2a5a-4bf2-88e6-646547aaba59"
   },
   {
-   "company": "DoorDash",
-   "id": "8432514",
-   "title": "Legal Director, ANZ",
+   "company": "Immutable",
+   "id": "a362d992-cf7b-4f85-ac48-8978a3b7cef2",
+   "title": "Engineering Manager",
    "location": "Sydney",
-   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8432514"
+   "url": "https://jobs.lever.co/immutable/a362d992-cf7b-4f85-ac48-8978a3b7cef2"
   },
   {
-   "company": "DoorDash",
-   "id": "8430688",
-   "title": "Strategic Account Development Executive, SMB",
-   "location": "Sydney, NSW; Melbourne, VIC",
-   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8430688"
+   "company": "Xero",
+   "id": "f841d239-18cb-4d8c-9314-f3ffd849cf36",
+   "title": "Head of Product, Data and AI Platform",
+   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/f841d239-18cb-4d8c-9314-f3ffd849cf36"
   },
   {
-   "company": "Block",
-   "id": "5498299008",
-   "title": "Sales Enablement Manager",
-   "location": "Sydney, Australia",
-   "url": "http://block.xyz/careers/jobs/5498299008?gh_jid=5498299008"
+   "company": "Xero",
+   "id": "f7db1006-9f74-478c-ac7f-718329a9500f",
+   "title": "Senior Engineer - FDE AI",
+   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/f7db1006-9f74-478c-ac7f-718329a9500f"
   },
   {
    "company": "Anduril Industries",
-   "id": "5176778007",
-   "title": "Senior Platform Engineer / Senior DevOps Engineer / Senior Infrastructure Engineer / Senior Site Reliability Engineer",
+   "id": "5313901007",
+   "title": "Senior Supply Planner",
    "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176778007?gh_jid=5176778007"
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313901007?gh_jid=5313901007"
   },
   {
-   "company": "Neara",
-   "id": "0b339114-7d60-4236-b464-8f44de16b9da",
-   "title": "Graduate Software Engineer",
-   "location": "Sydney | Sydney | NSW | Australia",
-   "url": "https://jobs.ashbyhq.com/neara/0b339114-7d60-4236-b464-8f44de16b9da"
+   "company": "Tyro Payments",
+   "id": "8822923",
+   "title": "Security GRC Lead",
+   "location": "Sydney, Australia",
+   "url": "https://careers.tyro.com/jobs/8822923-security-grc-lead"
   },
   {
-   "company": "Quantium",
-   "id": "4005963201",
-   "title": "Lead Salesforce Engineer",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4005963201"
-  },
-  {
-   "company": "Nuix",
-   "id": "8817616",
-   "title": "Software Engineer (Mid-Level), AI",
-   "location": "Sydney (AU), Sydney, Australia",
-   "url": "https://careers.nuix.com/jobs/8817616-software-engineer-mid-level-ai"
+   "company": "Tyro Payments",
+   "id": "8822893",
+   "title": "Customer Support Specialist",
+   "location": "Sydney, Australia",
+   "url": "https://careers.tyro.com/jobs/8822893-customer-support-specialist"
   }
  ],
  "openIds": {
@@ -331,11 +324,9 @@
    "0da9a784-d6ed-47a6-a6df-3b3ae6a94c5e",
    "0faee637-985f-4ee5-9bfa-dda75d0a19a1",
    "107abce5-d3a7-4f98-b5e6-4332edae3803",
-   "9c69b527-1554-448e-848c-144539c9a0f0",
    "aa6353e6-0db4-4d0d-a090-d3ef32927436",
    "ac8bb53e-fd80-444b-9ea2-adf60b763b2a",
-   "b7600143-d383-4c0a-bbfe-93f886c77ef1",
-   "fe75ca9d-887d-4094-aa19-739c9d90e572"
+   "b7600143-d383-4c0a-bbfe-93f886c77ef1"
   ],
   "Harrison.ai": [
    "f8a1eddc-ca1a-4ad6-b85f-ca9ee50a7605",
@@ -343,6 +334,7 @@
   ],
   "SiteMinder": [
    "0d233b80-0970-49a5-adf0-dd43c9d5ab19",
+   "a215f46a-2a5a-4bf2-88e6-646547aaba59",
    "a34e20a3-a7cf-4d62-afc1-1122822d388f"
   ],
   "PEXA": [],
@@ -388,7 +380,8 @@
   ],
   "Immutable": [
    "80353766-d815-497e-bf5f-17594677fcd9",
-   "8fcf6f7a-8cd4-45f8-a799-f731ca476b3a"
+   "8fcf6f7a-8cd4-45f8-a799-f731ca476b3a",
+   "a362d992-cf7b-4f85-ac48-8978a3b7cef2"
   ],
   "Eucalyptus": [
    "4709366005",
@@ -406,7 +399,6 @@
    "4748771005",
    "4749344005",
    "4750931005",
-   "4750968005",
    "4751434005",
    "4751729005",
    "4751733005",
@@ -458,17 +450,14 @@
    "17b85baf-db29-4a15-b9d9-7f0decc193ce",
    "1c62a5d8-3fa7-4ff7-a3b6-366198904eed",
    "21751d35-7851-4c2d-a2ab-1ac68cfcdcec",
-   "230ab009-6369-4ea8-8fcd-e3a17476f118",
    "24e3efcc-2c26-468a-9c03-f44ad0356037",
    "2ed8d301-092a-4717-92c1-39568e06e7c6",
-   "3954a3b2-6f34-4b29-984c-77f5d5ca813e",
    "4208d853-f717-4cae-bbc1-126275760ecf",
    "476734a4-efd8-488c-ac6a-20c52bc07a5d",
    "4f9a785e-0cd4-4e96-ba9e-d0cccc2e29e5",
    "5a81fcc0-a3a5-410e-8f96-22afd2c09116",
    "61a20e41-cd05-4637-951d-34737c8e17eb",
    "6c8a857d-0e7a-4d6e-a6de-3bff8193adab",
-   "8fed11a8-5109-4787-8a2a-a75d860703e2",
    "989f4292-f94c-48e2-9094-cdeba8c79578",
    "9eef7111-d180-4e9e-a3df-f5f36f8b61f8",
    "a7d02205-19ea-40ba-80e0-1c9a448998c3",
@@ -482,7 +471,9 @@
    "e068b107-cf80-4f07-bcfb-947fd05afaa0",
    "e878c8be-687d-459d-a7b0-3578dcc6b3b1",
    "eae69ea6-e9d2-42d9-ac73-ab375834d87f",
-   "ef013117-4e51-4d60-81e3-6dd78f9cbede"
+   "ef013117-4e51-4d60-81e3-6dd78f9cbede",
+   "f7db1006-9f74-478c-ac7f-718329a9500f",
+   "f841d239-18cb-4d8c-9314-f3ffd849cf36"
   ],
   "Airbnb": [
    "7107054",
@@ -556,7 +547,6 @@
    "3f8ea448-a415-4358-8daa-88fbdeb39a16",
    "5454001c-481c-490a-8ba5-63a3a80d3d05",
    "64abd634-cc9e-4917-9fa0-25cc31d13ca7",
-   "8fa7b485-0429-470c-90d0-671ba14aed9a",
    "9a66506b-d584-4d7a-a64d-c284a3dc1b64",
    "abc14660-111d-4c03-a86a-a249039dedef",
    "d1ace02b-12d8-4c3e-b0d5-abf90a3906e8",
@@ -639,7 +629,8 @@
    "5298294007",
    "5299201007",
    "5309824007",
-   "5310639007"
+   "5310639007",
+   "5313901007"
   ],
   "Cognition": [
    "42be09bc-f25a-4b4b-8b78-d247d773d126",
@@ -703,7 +694,9 @@
    "8565620",
    "8654410",
    "8758695",
-   "8797329"
+   "8797329",
+   "8822893",
+   "8822923"
   ],
   "Nuix": [
    "8093595",
