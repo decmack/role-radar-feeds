@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-03T04:02:34+00:00",
+ "generatedAt": "2026-12-03T10:37:55+00:00",
  "sydneyDate": "2026-12-03",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 10,
+ "newCount": 5,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 67,
+   "total": 68,
    "australia": 24
   },
   "Deputy": {
@@ -23,8 +23,8 @@
   },
   "Objective Corporation": {
    "status": "ok",
-   "total": 10,
-   "australia": 8
+   "total": 11,
+   "australia": 9
   },
   "Macquarie Technology Group": {
    "status": "ok",
@@ -43,7 +43,7 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 32,
+   "total": 33,
    "australia": 1
   },
   "PEXA": {
@@ -73,7 +73,7 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 77,
+   "total": 78,
    "australia": 22
   },
   "Silicon Quantum Computing": {
@@ -88,28 +88,28 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 103,
-   "australia": 28
+   "total": 99,
+   "australia": 27
   },
   "Airbnb": {
    "status": "ok",
-   "total": 190,
+   "total": 189,
    "australia": 4
   },
   "Stripe": {
    "status": "ok",
-   "total": 761,
+   "total": 759,
    "australia": 21
   },
   "DoorDash": {
    "status": "ok",
-   "total": 20,
+   "total": 19,
    "australia": 13
   },
   "Block": {
    "status": "ok",
-   "total": 179,
-   "australia": 18
+   "total": 177,
+   "australia": 17
   },
   "Haast": {
    "status": "ok",
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 342,
+   "total": 341,
    "australia": 4
   },
   "Cursor (Anysphere)": {
@@ -132,18 +132,18 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2631,
+   "total": 2629,
    "australia": 70
   },
   "Cognition": {
    "status": "ok",
-   "total": 120,
+   "total": 119,
    "australia": 6
   },
   "Neara": {
    "status": "ok",
-   "total": 45,
-   "australia": 13
+   "total": 46,
+   "australia": 14
   },
   "Quantium": {
    "status": "ok",
@@ -157,8 +157,8 @@
   },
   "NEXTDC": {
    "status": "ok",
-   "total": 12,
-   "australia": 5
+   "total": 13,
+   "australia": 6
   },
   "Presien": {
    "status": "ok",
@@ -203,74 +203,39 @@
  },
  "newRoles": [
   {
-   "company": "Firmus",
-   "id": "5495364008",
-   "title": "Infrastructure Operations Manager",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5495364008"
-  },
-  {
-   "company": "Firmus",
-   "id": "5496111008",
-   "title": "Project Office Coordinator",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5496111008"
-  },
-  {
-   "company": "Firmus",
-   "id": "5261720008",
-   "title": "Senior Power Systems SCADA and Controls Engineer",
-   "location": "Launceston, Tasmania, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5261720008"
-  },
-  {
-   "company": "Eucalyptus",
-   "id": "4760304005",
-   "title": "Creator and Affiliate Manager",
-   "location": "AU - HQ - NSW",
-   "url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4760304005"
-  },
-  {
-   "company": "Stripe",
-   "id": "8330808",
-   "title": "Account Executive, SMB Hunter",
-   "location": "Sydney Or Mebourne",
-   "url": "https://stripe.com/jobs/search?gh_jid=8330808"
-  },
-  {
-   "company": "Stripe",
-   "id": "8440260",
-   "title": "Sales Manager, Startups & AI AUNZ",
-   "location": "Sydney Or Melbourne",
-   "url": "https://stripe.com/jobs/search?gh_jid=8440260"
+   "company": "Objective Corporation",
+   "id": "9b5d194a-fb03-4f16-a6f5-a7112548ca8b",
+   "title": "Account Director",
+   "location": "Sydney | Melbourne",
+   "url": "https://jobs.lever.co/objective/9b5d194a-fb03-4f16-a6f5-a7112548ca8b"
   },
   {
    "company": "DoorDash",
-   "id": "8436910",
-   "title": "Field Account Executive, SMB",
-   "location": "Sydney",
-   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8436910"
+   "id": "8434437",
+   "title": "Associate Manager, Brand Partnerships",
+   "location": "Melbourne, VIC; Sydney, NSW",
+   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8434437"
   },
   {
-   "company": "Legora",
-   "id": "8c0b3fea-399e-4cf3-9877-3d6f34bc1dc1",
-   "title": "Legal Engineer, In-house",
-   "location": "Sydney | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/legora/8c0b3fea-399e-4cf3-9877-3d6f34bc1dc1"
+   "company": "DoorDash",
+   "id": "8437146",
+   "title": "Senior Manager, Customer Experience & Integrity",
+   "location": "Melbourne, VIC; Sydney, NSW",
+   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8437146"
   },
   {
-   "company": "Anduril Industries",
-   "id": "5315097007",
-   "title": "Senior Construction Manager",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315097007?gh_jid=5315097007"
+   "company": "Neara",
+   "id": "233b91ef-2eaf-46d0-a652-e292a0ef7f09",
+   "title": "Research Scientist ",
+   "location": "Sydney | Sydney | NSW | Australia",
+   "url": "https://jobs.ashbyhq.com/neara/233b91ef-2eaf-46d0-a652-e292a0ef7f09"
   },
   {
-   "company": "Quantium",
-   "id": "4010088201",
-   "title": "Senior Platform Engineer",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4010088201"
+   "company": "NEXTDC",
+   "id": "744000164959439",
+   "title": "24/7 Data Centre Technician",
+   "location": "Horsley Park, NSW, au",
+   "url": "https://jobs.smartrecruiters.com/NEXTDC/744000164959439"
   }
  ],
  "openIds": {
@@ -319,6 +284,7 @@
    "101480fe-2381-4843-85e8-f93cb915d894",
    "1271fa98-e7c3-4d05-841e-231cfc25d392",
    "2bd11560-d0a6-4947-89b2-91bfb7a2e097",
+   "9b5d194a-fb03-4f16-a6f5-a7112548ca8b",
    "9f5190e5-1186-4838-bef4-e0c285a0f1a8",
    "bc3aeea3-4e1c-47aa-a7ce-13443d41add1",
    "c7568f5f-dc2b-412f-bee0-9b8182f2efb8",
@@ -484,7 +450,6 @@
    "dbfc4c14-2b57-4542-b4bf-e9d54e2bb9fd",
    "e068b107-cf80-4f07-bcfb-947fd05afaa0",
    "e878c8be-687d-459d-a7b0-3578dcc6b3b1",
-   "eae69ea6-e9d2-42d9-ac73-ab375834d87f",
    "ef013117-4e51-4d60-81e3-6dd78f9cbede",
    "f841d239-18cb-4d8c-9314-f3ffd849cf36"
   ],
@@ -521,7 +486,6 @@
    "7123179",
    "7126705",
    "7154008",
-   "7195841",
    "7518634",
    "7821986",
    "8279393",
@@ -530,7 +494,8 @@
    "8416366",
    "8430688",
    "8432514",
-   "8436910"
+   "8434437",
+   "8437146"
   ],
   "Block": [
    "4983725008",
@@ -549,8 +514,7 @@
    "5481774008",
    "5485447008",
    "5490210008",
-   "5493825008",
-   "5498299008"
+   "5493825008"
   ],
   "Haast": [
    "2e9b6ff7-9564-4f39-a009-0ae9d501b76f"
@@ -661,6 +625,7 @@
    "11e025a4-7697-46f1-b9ad-bbf3f0980949",
    "196f8d8c-6556-4eca-8b03-b34e1946e76a",
    "1ea30af7-974f-49cf-8742-edcfc4230c52",
+   "233b91ef-2eaf-46d0-a652-e292a0ef7f09",
    "357478aa-cfae-42c0-b2b9-b90dd9be1e38",
    "42e1da92-26a4-44ff-87c4-d6295de17fb8",
    "5d5bc539-94cc-46dc-b3cb-8336e03e6378",
@@ -698,7 +663,8 @@
    "744000159746959",
    "744000160124819",
    "744000160125310",
-   "744000160543109"
+   "744000160543109",
+   "744000164959439"
   ],
   "Presien": [],
   "Tyro Payments": [
