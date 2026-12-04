@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T05:23:49+00:00",
- "sydneyDate": "2026-12-04",
+ "generatedAt": "2026-12-04T17:24:23+00:00",
+ "sydneyDate": "2026-12-05",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 7,
+ "newCount": 2,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -43,7 +43,7 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 32,
+   "total": 34,
    "australia": 1
   },
   "PEXA": {
@@ -88,17 +88,17 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 103,
+   "total": 104,
    "australia": 28
   },
   "Airbnb": {
    "status": "ok",
-   "total": 189,
+   "total": 190,
    "australia": 4
   },
   "Stripe": {
    "status": "ok",
-   "total": 761,
+   "total": 749,
    "australia": 21
   },
   "DoorDash": {
@@ -118,7 +118,7 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 328,
+   "total": 322,
    "australia": 12
   },
   "Nebius": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2599,
-   "australia": 67
+   "total": 2598,
+   "australia": 66
   },
   "Cognition": {
    "status": "ok",
-   "total": 124,
+   "total": 125,
    "australia": 6
   },
   "Neara": {
@@ -157,8 +157,8 @@
   },
   "NEXTDC": {
    "status": "ok",
-   "total": 13,
-   "australia": 6
+   "total": 15,
+   "australia": 7
   },
   "Presien": {
    "status": "ok",
@@ -172,7 +172,7 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 21,
+   "total": 20,
    "australia": 11
   },
   "Orro Group": {
@@ -203,53 +203,18 @@
  },
  "newRoles": [
   {
-   "company": "AirTrunk",
-   "id": "8217451003",
-   "title": "Associate Director, Commercial - Customer Deliverables",
-   "location": "AirTrunk HQ - North Sydney; North Shore, Sydney",
-   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8217451003"
+   "company": "Neara",
+   "id": "ac079d90-5bbc-4fb1-8b26-8356cc0a2b29",
+   "title": "Customer Value Architect",
+   "location": "Sydney | Sydney | NSW | Australia",
+   "url": "https://jobs.ashbyhq.com/neara/ac079d90-5bbc-4fb1-8b26-8356cc0a2b29"
   },
   {
-   "company": "Firmus",
-   "id": "5499928008",
-   "title": "DevSecOps Engineer",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5499928008"
-  },
-  {
-   "company": "Firmus",
-   "id": "5499927008",
-   "title": "IT Manager",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5499927008"
-  },
-  {
-   "company": "Firmus",
-   "id": "5499924008",
-   "title": "Senior Business Systems & Integration Engineer",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5499924008"
-  },
-  {
-   "company": "Firmus",
-   "id": "5499926008",
-   "title": "Senior Cloud & Automation Engineer (AWS/Azure)",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5499926008"
-  },
-  {
-   "company": "Xero",
-   "id": "bcc899bf-ca93-46b2-9490-9c8b61cfbe33",
-   "title": "Talent Experience Specialist - 6 month FTC",
-   "location": "AU: Sydney (45 Clarence St) | AU: Melbourne: (260 Burwood Rd) | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/bcc899bf-ca93-46b2-9490-9c8b61cfbe33"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5316181007",
-   "title": "Senior Salesforce Developer",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5316181007?gh_jid=5316181007"
+   "company": "NEXTDC",
+   "id": "744000165175709",
+   "title": "Lead Building Information Modeller ",
+   "location": "Sydney, NSW, au",
+   "url": "https://jobs.smartrecruiters.com/NEXTDC/744000165175709"
   }
  ],
  "openIds": {
@@ -582,7 +547,6 @@
    "5176763007",
    "5176765007",
    "5176778007",
-   "5179637007",
    "5198217007",
    "5206616007",
    "5206617007",
@@ -641,9 +605,9 @@
    "357478aa-cfae-42c0-b2b9-b90dd9be1e38",
    "42e1da92-26a4-44ff-87c4-d6295de17fb8",
    "5d5bc539-94cc-46dc-b3cb-8336e03e6378",
-   "70ff4fd8-ae81-43d7-82b1-9a01321ea298",
    "7542aea3-0d9c-4f22-8727-eeb1b720084c",
    "7e8276c4-3d97-439c-8975-59ccf1884a2d",
+   "ac079d90-5bbc-4fb1-8b26-8356cc0a2b29",
    "b89c5fc1-3997-4a43-bb4e-99f791622742",
    "e36a2d43-e6fe-442d-b2cc-34a76b76e57d"
   ],
@@ -673,7 +637,8 @@
    "744000160124819",
    "744000160125310",
    "744000160543109",
-   "744000164959439"
+   "744000164959439",
+   "744000165175709"
   ],
   "Presien": [],
   "Tyro Payments": [
