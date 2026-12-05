@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T17:24:23+00:00",
- "sydneyDate": "2026-12-05",
+ "generatedAt": "2026-12-05T13:31:54+00:00",
+ "sydneyDate": "2026-12-06",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 2,
+ "newCount": 0,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -33,17 +33,17 @@
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
-   "total": 20,
+   "total": 21,
    "australia": 3
   },
   "Harrison.ai": {
    "status": "ok",
-   "total": 7,
+   "total": 8,
    "australia": 2
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 34,
+   "total": 33,
    "australia": 1
   },
   "PEXA": {
@@ -88,27 +88,27 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 104,
+   "total": 106,
    "australia": 28
   },
   "Airbnb": {
    "status": "ok",
-   "total": 190,
+   "total": 191,
    "australia": 4
   },
   "Stripe": {
    "status": "ok",
-   "total": 749,
+   "total": 750,
    "australia": 21
   },
   "DoorDash": {
    "status": "ok",
-   "total": 19,
+   "total": 18,
    "australia": 13
   },
   "Block": {
    "status": "ok",
-   "total": 180,
+   "total": 178,
    "australia": 17
   },
   "Haast": {
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 341,
+   "total": 340,
    "australia": 3
   },
   "Cursor (Anysphere)": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2598,
+   "total": 2603,
    "australia": 66
   },
   "Cognition": {
    "status": "ok",
-   "total": 125,
+   "total": 127,
    "australia": 6
   },
   "Neara": {
@@ -201,22 +201,7 @@
    "australia": 0
   }
  },
- "newRoles": [
-  {
-   "company": "Neara",
-   "id": "ac079d90-5bbc-4fb1-8b26-8356cc0a2b29",
-   "title": "Customer Value Architect",
-   "location": "Sydney | Sydney | NSW | Australia",
-   "url": "https://jobs.ashbyhq.com/neara/ac079d90-5bbc-4fb1-8b26-8356cc0a2b29"
-  },
-  {
-   "company": "NEXTDC",
-   "id": "744000165175709",
-   "title": "Lead Building Information Modeller ",
-   "location": "Sydney, NSW, au",
-   "url": "https://jobs.smartrecruiters.com/NEXTDC/744000165175709"
-  }
- ],
+ "newRoles": [],
  "openIds": {
   "AirTrunk": [
    "7633479003",
