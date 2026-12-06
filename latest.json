@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T17:28:54+00:00",
- "sydneyDate": "2026-12-06",
+ "generatedAt": "2026-12-06T13:44:58+00:00",
+ "sydneyDate": "2026-12-07",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
@@ -73,7 +73,7 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 76,
+   "total": 75,
    "australia": 19
   },
   "Silicon Quantum Computing": {
