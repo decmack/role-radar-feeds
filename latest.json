@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-06T17:26:43+00:00",
- "sydneyDate": "2026-12-07",
+ "generatedAt": "2026-12-07T15:50:07+00:00",
+ "sydneyDate": "2026-12-08",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 0,
+ "newCount": 10,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -13,8 +13,8 @@
   },
   "Deputy": {
    "status": "ok",
-   "total": 0,
-   "australia": 0
+   "total": 1,
+   "australia": 1
   },
   "Q-CTRL": {
    "status": "ok",
@@ -28,7 +28,7 @@
   },
   "Macquarie Technology Group": {
    "status": "ok",
-   "total": 15,
+   "total": 14,
    "australia": 13
   },
   "SafetyCulture (Mitti)": {
@@ -38,7 +38,7 @@
   },
   "Harrison.ai": {
    "status": "ok",
-   "total": 8,
+   "total": 9,
    "australia": 2
   },
   "SiteMinder": {
@@ -53,13 +53,13 @@
   },
   "Firmus": {
    "status": "ok",
-   "total": 71,
-   "australia": 33
+   "total": 72,
+   "australia": 34
   },
   "First Focus": {
    "status": "ok",
-   "total": 52,
-   "australia": 6
+   "total": 43,
+   "australia": 1
   },
   "Rokt": {
    "status": "ok",
@@ -73,38 +73,38 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 75,
+   "total": 73,
    "australia": 19
   },
   "Silicon Quantum Computing": {
    "status": "ok",
-   "total": 9,
-   "australia": 9
+   "total": 11,
+   "australia": 11
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 56,
-   "australia": 20
+   "total": 51,
+   "australia": 18
   },
   "Xero": {
    "status": "ok",
-   "total": 106,
-   "australia": 28
+   "total": 104,
+   "australia": 27
   },
   "Airbnb": {
    "status": "ok",
-   "total": 191,
+   "total": 192,
    "australia": 4
   },
   "Stripe": {
    "status": "ok",
-   "total": 750,
+   "total": 747,
    "australia": 21
   },
   "DoorDash": {
    "status": "ok",
-   "total": 18,
-   "australia": 13
+   "total": 19,
+   "australia": 14
   },
   "Block": {
    "status": "ok",
@@ -118,13 +118,13 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 322,
-   "australia": 12
+   "total": 323,
+   "australia": 11
   },
   "Nebius": {
    "status": "ok",
-   "total": 340,
-   "australia": 3
+   "total": 346,
+   "australia": 5
   },
   "Cursor (Anysphere)": {
    "status": "error",
@@ -132,8 +132,8 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2603,
-   "australia": 66
+   "total": 2602,
+   "australia": 65
   },
   "Cognition": {
    "status": "ok",
@@ -142,17 +142,17 @@
   },
   "Neara": {
    "status": "ok",
-   "total": 46,
-   "australia": 14
+   "total": 47,
+   "australia": 15
   },
   "Quantium": {
    "status": "ok",
-   "total": 31,
-   "australia": 17
+   "total": 30,
+   "australia": 16
   },
   "Lyrebird Health": {
    "status": "ok",
-   "total": 8,
+   "total": 7,
    "australia": 0
   },
   "NEXTDC": {
@@ -172,8 +172,8 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 20,
-   "australia": 11
+   "total": 19,
+   "australia": 10
   },
   "Orro Group": {
    "status": "ok",
@@ -187,8 +187,8 @@
   },
   "Koala": {
    "status": "ok",
-   "total": 7,
-   "australia": 4
+   "total": 6,
+   "australia": 3
   },
   "DiUS": {
    "status": "ok",
@@ -201,7 +201,78 @@
    "australia": 0
   }
  },
- "newRoles": [],
+ "newRoles": [
+  {
+   "company": "Deputy",
+   "id": "0f2b6750-28ab-4cca-b716-eb2a1532fbe2",
+   "title": "Workplace Experience Manager",
+   "location": "Sydney",
+   "url": "https://jobs.lever.co/deputy/0f2b6750-28ab-4cca-b716-eb2a1532fbe2"
+  },
+  {
+   "company": "Firmus",
+   "id": "5202644008",
+   "title": "Data Center Field Service Technician",
+   "location": "Wesley Vale, Tasmania, Australia",
+   "url": "https://job-boards.greenhouse.io/firmus/jobs/5202644008"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4010260201",
+   "title": "Marketing Lead",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010260201"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4010249201",
+   "title": "Support Officer, IT",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010249201"
+  },
+  {
+   "company": "Xero",
+   "id": "a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
+   "title": "Principal ML and AI Engineer - AI Products",
+   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/a645b77e-8d7a-4af5-b9f4-5f99c0e75594"
+  },
+  {
+   "company": "Xero",
+   "id": "0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
+   "title": "Principal Engineer - Data & AI Platforms",
+   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7"
+  },
+  {
+   "company": "DoorDash",
+   "id": "7195841",
+   "title": "Senior Associate, Strategy & Operations (International New Verticals)",
+   "location": "Sydney, NSW; Melbourne, VIC",
+   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/7195841"
+  },
+  {
+   "company": "Nebius",
+   "id": "5060153101",
+   "title": "Data Center Design Lead, APAC",
+   "location": "Remote - APAC",
+   "url": "https://careers.nebius.com/?gh_jid=5060153101"
+  },
+  {
+   "company": "Nebius",
+   "id": "5055929101",
+   "title": "P2P Systems Administrator",
+   "location": "Remote",
+   "url": "https://careers.nebius.com/?gh_jid=5055929101"
+  },
+  {
+   "company": "Neara",
+   "id": "2d6b5f05-ed72-4237-bbc6-8ae120de8b6b",
+   "title": "Senior Security Engineer (Software & Platform)",
+   "location": "Sydney | Australia Remote | Sydney | NSW | Australia",
+   "url": "https://jobs.ashbyhq.com/neara/2d6b5f05-ed72-4237-bbc6-8ae120de8b6b"
+  }
+ ],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -230,7 +301,9 @@
    "8213830003",
    "8217451003"
   ],
-  "Deputy": [],
+  "Deputy": [
+   "0f2b6750-28ab-4cca-b716-eb2a1532fbe2"
+  ],
   "Q-CTRL": [
    "034bcae2-8f2d-4bbe-9005-f6ba6b014c6d",
    "07f373bf-2b70-4312-a432-cacc6065d30c",
@@ -285,6 +358,7 @@
   ],
   "PEXA": [],
   "Firmus": [
+   "5202644008",
    "5253313008",
    "5261720008",
    "5368270008",
@@ -320,12 +394,7 @@
    "5499928008"
   ],
   "First Focus": [
-   "278145312B",
-   "62ADE7B504",
-   "93BF8DBA9B",
-   "A607FE1FC9",
-   "A6D09489AF",
-   "CFC1EECB82"
+   "A607FE1FC9"
   ],
   "Rokt": [
    "78589A4D7B"
@@ -365,14 +434,14 @@
    "4005907201",
    "4007736201",
    "4007744201",
-   "4008605201"
+   "4008605201",
+   "4010249201",
+   "4010260201"
   ],
   "CDC Data Centres": [
    "01695A4A31",
    "11628F1A69",
    "3530EDC7A5",
-   "358675DA81",
-   "4CF99286D9",
    "5C34BF3173",
    "5FF5E535C6",
    "6A788D3403",
@@ -391,7 +460,7 @@
   ],
   "Xero": [
    "03e1237c-db16-4cd5-8cc8-0a1eef12e36e",
-   "09fa178b-b997-4f48-ae19-b8a61919cef0",
+   "0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
    "138b9018-6c2a-47cc-93f0-53545fa604a9",
    "17b85baf-db29-4a15-b9d9-7f0decc193ce",
    "1c62a5d8-3fa7-4ff7-a3b6-366198904eed",
@@ -405,17 +474,16 @@
    "6c8a857d-0e7a-4d6e-a6de-3bff8193adab",
    "989f4292-f94c-48e2-9094-cdeba8c79578",
    "9eef7111-d180-4e9e-a3df-f5f36f8b61f8",
+   "a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
    "a7d02205-19ea-40ba-80e0-1c9a448998c3",
    "ad759cb7-dde3-40d9-b5e7-fb73c907a668",
    "b5d8ca65-c368-4dae-9e48-307b426e6147",
    "b8dda96e-f152-49a8-822b-aaa6c178c0db",
    "bcc899bf-ca93-46b2-9490-9c8b61cfbe33",
-   "c1e862f2-feab-4940-b822-fd265f2fb1f3",
    "ce864d81-9870-412d-85da-c71538790961",
    "d315f9c5-71d5-4b2c-9de4-eec0cbb15947",
    "dbfc4c14-2b57-4542-b4bf-e9d54e2bb9fd",
    "e068b107-cf80-4f07-bcfb-947fd05afaa0",
-   "e878c8be-687d-459d-a7b0-3578dcc6b3b1",
    "ef013117-4e51-4d60-81e3-6dd78f9cbede",
    "f841d239-18cb-4d8c-9314-f3ffd849cf36"
   ],
@@ -452,6 +520,7 @@
    "7123179",
    "7126705",
    "7154008",
+   "7195841",
    "7518634",
    "7821986",
    "8279393",
@@ -496,13 +565,14 @@
    "abc14660-111d-4c03-a86a-a249039dedef",
    "d1ace02b-12d8-4c3e-b0d5-abf90a3906e8",
    "df085356-554f-4d5b-97c0-50db79c83a00",
-   "eac71565-6fd2-40e6-a50c-7c4ea009e286",
    "ee5271ac-8205-4f44-983a-f8a4f2385d37"
   ],
   "Nebius": [
    "4911725101",
    "4913573101",
-   "5018716101"
+   "5018716101",
+   "5055929101",
+   "5060153101"
   ],
   "Anduril Industries": [
    "4865496007",
@@ -546,7 +616,6 @@
    "5263876007",
    "5267096007",
    "5268176007",
-   "5270752007",
    "5274685007",
    "5275748007",
    "5275941007",
@@ -587,6 +656,7 @@
    "196f8d8c-6556-4eca-8b03-b34e1946e76a",
    "1ea30af7-974f-49cf-8742-edcfc4230c52",
    "233b91ef-2eaf-46d0-a652-e292a0ef7f09",
+   "2d6b5f05-ed72-4237-bbc6-8ae120de8b6b",
    "357478aa-cfae-42c0-b2b9-b90dd9be1e38",
    "42e1da92-26a4-44ff-87c4-d6295de17fb8",
    "5d5bc539-94cc-46dc-b3cb-8336e03e6378",
@@ -607,7 +677,6 @@
    "4007653201",
    "4007692201",
    "4007897201",
-   "4008590201",
    "4008629201",
    "4008904201",
    "4009540201",
@@ -642,7 +711,6 @@
    "8263046",
    "8294799",
    "8348739",
-   "8348741",
    "8620788",
    "8744561",
    "8785751",
@@ -659,7 +727,6 @@
    "8661315"
   ],
   "Koala": [
-   "8326480",
    "8612236",
    "8669583",
    "8694303"
