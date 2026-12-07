@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-07T15:50:07+00:00",
+ "generatedAt": "2026-12-07T22:06:46+00:00",
  "sydneyDate": "2026-12-08",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 10,
+ "newCount": 3,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -28,8 +28,8 @@
   },
   "Macquarie Technology Group": {
    "status": "ok",
-   "total": 14,
-   "australia": 13
+   "total": 13,
+   "australia": 12
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
@@ -43,8 +43,8 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 33,
-   "australia": 1
+   "total": 35,
+   "australia": 3
   },
   "PEXA": {
    "status": "ok",
@@ -73,7 +73,7 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 73,
+   "total": 72,
    "australia": 19
   },
   "Silicon Quantum Computing": {
@@ -88,18 +88,18 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 104,
+   "total": 105,
    "australia": 27
   },
   "Airbnb": {
    "status": "ok",
-   "total": 192,
+   "total": 193,
    "australia": 4
   },
   "Stripe": {
    "status": "ok",
    "total": 747,
-   "australia": 21
+   "australia": 20
   },
   "DoorDash": {
    "status": "ok",
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 178,
+   "total": 180,
    "australia": 17
   },
   "Haast": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2602,
+   "total": 2599,
    "australia": 65
   },
   "Cognition": {
    "status": "ok",
-   "total": 127,
+   "total": 126,
    "australia": 6
   },
   "Neara": {
@@ -203,74 +203,25 @@
  },
  "newRoles": [
   {
-   "company": "Deputy",
-   "id": "0f2b6750-28ab-4cca-b716-eb2a1532fbe2",
-   "title": "Workplace Experience Manager",
-   "location": "Sydney",
-   "url": "https://jobs.lever.co/deputy/0f2b6750-28ab-4cca-b716-eb2a1532fbe2"
+   "company": "SiteMinder",
+   "id": "c75ddb78-49cf-441f-831c-4c47b823fd8c",
+   "title": "Head of Growth",
+   "location": "Sydney | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/SiteMinder/c75ddb78-49cf-441f-831c-4c47b823fd8c"
   },
   {
-   "company": "Firmus",
-   "id": "5202644008",
-   "title": "Data Center Field Service Technician",
-   "location": "Wesley Vale, Tasmania, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5202644008"
+   "company": "SiteMinder",
+   "id": "a215f46a-2a5a-4bf2-88e6-646547aaba59",
+   "title": "Technical Program Manager",
+   "location": "Sydney | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/SiteMinder/a215f46a-2a5a-4bf2-88e6-646547aaba59"
   },
   {
-   "company": "Silicon Quantum Computing",
-   "id": "4010260201",
-   "title": "Marketing Lead",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010260201"
-  },
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4010249201",
-   "title": "Support Officer, IT",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010249201"
-  },
-  {
-   "company": "Xero",
-   "id": "a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
-   "title": "Principal ML and AI Engineer - AI Products",
-   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/a645b77e-8d7a-4af5-b9f4-5f99c0e75594"
-  },
-  {
-   "company": "Xero",
-   "id": "0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
-   "title": "Principal Engineer - Data & AI Platforms",
-   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7"
-  },
-  {
-   "company": "DoorDash",
-   "id": "7195841",
-   "title": "Senior Associate, Strategy & Operations (International New Verticals)",
-   "location": "Sydney, NSW; Melbourne, VIC",
-   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/7195841"
-  },
-  {
-   "company": "Nebius",
-   "id": "5060153101",
-   "title": "Data Center Design Lead, APAC",
-   "location": "Remote - APAC",
-   "url": "https://careers.nebius.com/?gh_jid=5060153101"
-  },
-  {
-   "company": "Nebius",
-   "id": "5055929101",
-   "title": "P2P Systems Administrator",
+   "company": "Anduril Industries",
+   "id": "5312154007",
+   "title": "International Logistics and Customs Compliance Manager",
    "location": "Remote",
-   "url": "https://careers.nebius.com/?gh_jid=5055929101"
-  },
-  {
-   "company": "Neara",
-   "id": "2d6b5f05-ed72-4237-bbc6-8ae120de8b6b",
-   "title": "Senior Security Engineer (Software & Platform)",
-   "location": "Sydney | Australia Remote | Sydney | NSW | Australia",
-   "url": "https://jobs.ashbyhq.com/neara/2d6b5f05-ed72-4237-bbc6-8ae120de8b6b"
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312154007?gh_jid=5312154007"
   }
  ],
  "openIds": {
@@ -337,7 +288,6 @@
    "72bf66fd-a1d9-4e30-8b19-50368357ee9f",
    "75562216-ed57-4cad-9a12-e3ea7f8a5d6d",
    "9b61b73e-7fcf-4ac9-a221-a3b6aa3b93f2",
-   "b031c9ff-587f-4f6a-8473-7f7abf770eb1",
    "b5c7c81f-c961-4605-9c2b-01c6fa908b07",
    "d2da8d92-a2e2-4702-95b5-02a06d0eb0f3",
    "d5cc9e79-acfd-4a2b-8fff-8e09786897d7",
@@ -354,7 +304,9 @@
    "f93ebf53-acb2-48a1-8409-2f316b0f743c"
   ],
   "SiteMinder": [
-   "0d233b80-0970-49a5-adf0-dd43c9d5ab19"
+   "0d233b80-0970-49a5-adf0-dd43c9d5ab19",
+   "a215f46a-2a5a-4bf2-88e6-646547aaba59",
+   "c75ddb78-49cf-441f-831c-4c47b823fd8c"
   ],
   "PEXA": [],
   "Firmus": [
@@ -494,7 +446,6 @@
    "8377478"
   ],
   "Stripe": [
-   "7728618",
    "7975725",
    "8029128",
    "8080454",
@@ -609,7 +560,6 @@
    "5210043007",
    "5216647007",
    "5229521007",
-   "5234255007",
    "5241796007",
    "5246828007",
    "5254411007",
@@ -637,6 +587,7 @@
    "5299201007",
    "5309824007",
    "5310639007",
+   "5312154007",
    "5313901007",
    "5315097007",
    "5316181007"
