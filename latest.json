@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-07T22:06:46+00:00",
- "sydneyDate": "2026-12-08",
+ "generatedAt": "2026-12-08T15:44:19+00:00",
+ "sydneyDate": "2026-12-09",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 3,
+ "newCount": 6,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 71,
-   "australia": 25
+   "total": 69,
+   "australia": 24
   },
   "Deputy": {
    "status": "ok",
@@ -23,13 +23,13 @@
   },
   "Objective Corporation": {
    "status": "ok",
-   "total": 11,
+   "total": 10,
    "australia": 9
   },
   "Macquarie Technology Group": {
    "status": "ok",
-   "total": 13,
-   "australia": 12
+   "total": 14,
+   "australia": 13
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
@@ -43,17 +43,17 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 35,
+   "total": 34,
    "australia": 3
   },
   "PEXA": {
    "status": "ok",
-   "total": 3,
+   "total": 2,
    "australia": 0
   },
   "Firmus": {
    "status": "ok",
-   "total": 72,
+   "total": 74,
    "australia": 34
   },
   "First Focus": {
@@ -73,33 +73,33 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 72,
-   "australia": 19
+   "total": 73,
+   "australia": 20
   },
   "Silicon Quantum Computing": {
    "status": "ok",
-   "total": 11,
-   "australia": 11
+   "total": 13,
+   "australia": 13
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 51,
-   "australia": 18
+   "total": 47,
+   "australia": 17
   },
   "Xero": {
    "status": "ok",
-   "total": 105,
-   "australia": 27
+   "total": 102,
+   "australia": 22
   },
   "Airbnb": {
    "status": "ok",
-   "total": 193,
+   "total": 191,
    "australia": 4
   },
   "Stripe": {
    "status": "ok",
-   "total": 747,
-   "australia": 20
+   "total": 738,
+   "australia": 19
   },
   "DoorDash": {
    "status": "ok",
@@ -108,22 +108,22 @@
   },
   "Block": {
    "status": "ok",
-   "total": 180,
-   "australia": 17
+   "total": 178,
+   "australia": 16
   },
   "Haast": {
    "status": "ok",
-   "total": 4,
-   "australia": 1
+   "total": 3,
+   "australia": 0
   },
   "Legora": {
    "status": "ok",
-   "total": 323,
+   "total": 329,
    "australia": 11
   },
   "Nebius": {
    "status": "ok",
-   "total": 346,
+   "total": 343,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,8 +132,8 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2599,
-   "australia": 65
+   "total": 2607,
+   "australia": 66
   },
   "Cognition": {
    "status": "ok",
@@ -147,12 +147,12 @@
   },
   "Quantium": {
    "status": "ok",
-   "total": 30,
-   "australia": 16
+   "total": 29,
+   "australia": 15
   },
   "Lyrebird Health": {
    "status": "ok",
-   "total": 7,
+   "total": 6,
    "australia": 0
   },
   "NEXTDC": {
@@ -172,7 +172,7 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 19,
+   "total": 20,
    "australia": 10
   },
   "Orro Group": {
@@ -197,31 +197,52 @@
   },
   "Global Switch": {
    "status": "ok",
-   "total": 17,
+   "total": 16,
    "australia": 0
   }
  },
  "newRoles": [
   {
-   "company": "SiteMinder",
-   "id": "c75ddb78-49cf-441f-831c-4c47b823fd8c",
-   "title": "Head of Growth",
-   "location": "Sydney | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/SiteMinder/c75ddb78-49cf-441f-831c-4c47b823fd8c"
+   "company": "Macquarie Technology Group",
+   "id": "f09fb79a-4e0d-4c3e-a143-ba89d5fab85b",
+   "title": "CTO - Security and Infrastructure",
+   "location": "2 Market Street, Sydney NSW 2000",
+   "url": "https://jobs.lever.co/macquarietechnologygroup/f09fb79a-4e0d-4c3e-a143-ba89d5fab85b"
   },
   {
-   "company": "SiteMinder",
-   "id": "a215f46a-2a5a-4bf2-88e6-646547aaba59",
-   "title": "Technical Program Manager",
-   "location": "Sydney | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/SiteMinder/a215f46a-2a5a-4bf2-88e6-646547aaba59"
+   "company": "Firmus",
+   "id": "5495362008",
+   "title": "Senior Software Engineer, Observability ",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://job-boards.greenhouse.io/firmus/jobs/5495362008"
+  },
+  {
+   "company": "Eucalyptus",
+   "id": "4736508005",
+   "title": "CRM Manager",
+   "location": "AU - HQ - NSW",
+   "url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4736508005"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4010305201",
+   "title": "Quantum Processor Validation Engineer",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010305201"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4010306201",
+   "title": "Quantum Test and Verification Engineer",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010306201"
   },
   {
    "company": "Anduril Industries",
-   "id": "5312154007",
-   "title": "International Logistics and Customs Compliance Manager",
+   "id": "5315217007",
+   "title": "Senior Recruiter, Deployments Operations",
    "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312154007?gh_jid=5312154007"
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315217007?gh_jid=5315217007"
   }
  ],
  "openIds": {
@@ -238,7 +259,6 @@
    "8028949003",
    "8032434003",
    "8042310003",
-   "8045767003",
    "8064212003",
    "8168553003",
    "8196354003",
@@ -292,7 +312,8 @@
    "d2da8d92-a2e2-4702-95b5-02a06d0eb0f3",
    "d5cc9e79-acfd-4a2b-8fff-8e09786897d7",
    "e231d96a-44ef-4e02-a952-311272a62954",
-   "e6df010f-441e-4061-9799-fc62385d0598"
+   "e6df010f-441e-4061-9799-fc62385d0598",
+   "f09fb79a-4e0d-4c3e-a143-ba89d5fab85b"
   ],
   "SafetyCulture (Mitti)": [
    "0da9a784-d6ed-47a6-a6df-3b3ae6a94c5e",
@@ -337,7 +358,7 @@
    "5464482008",
    "5466634008",
    "5472075008",
-   "5480938008",
+   "5495362008",
    "5495364008",
    "5496111008",
    "5499924008",
@@ -359,6 +380,7 @@
   "Eucalyptus": [
    "4709366005",
    "4732639005",
+   "4736508005",
    "4736964005",
    "4738290005",
    "4738291005",
@@ -388,7 +410,9 @@
    "4007744201",
    "4008605201",
    "4010249201",
-   "4010260201"
+   "4010260201",
+   "4010305201",
+   "4010306201"
   ],
   "CDC Data Centres": [
    "01695A4A31",
@@ -405,15 +429,12 @@
    "C7E86CA821",
    "C982410A4F",
    "D864A113B5",
-   "DA657E3219",
    "DF6EF7FEFB",
    "EC98ABBFE8",
    "F22704FCC1"
   ],
   "Xero": [
-   "03e1237c-db16-4cd5-8cc8-0a1eef12e36e",
    "0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
-   "138b9018-6c2a-47cc-93f0-53545fa604a9",
    "17b85baf-db29-4a15-b9d9-7f0decc193ce",
    "1c62a5d8-3fa7-4ff7-a3b6-366198904eed",
    "21751d35-7851-4c2d-a2ab-1ac68cfcdcec",
@@ -423,18 +444,15 @@
    "4f9a785e-0cd4-4e96-ba9e-d0cccc2e29e5",
    "5a81fcc0-a3a5-410e-8f96-22afd2c09116",
    "61a20e41-cd05-4637-951d-34737c8e17eb",
-   "6c8a857d-0e7a-4d6e-a6de-3bff8193adab",
    "989f4292-f94c-48e2-9094-cdeba8c79578",
    "9eef7111-d180-4e9e-a3df-f5f36f8b61f8",
    "a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
-   "a7d02205-19ea-40ba-80e0-1c9a448998c3",
    "ad759cb7-dde3-40d9-b5e7-fb73c907a668",
    "b5d8ca65-c368-4dae-9e48-307b426e6147",
    "b8dda96e-f152-49a8-822b-aaa6c178c0db",
    "bcc899bf-ca93-46b2-9490-9c8b61cfbe33",
    "ce864d81-9870-412d-85da-c71538790961",
    "d315f9c5-71d5-4b2c-9de4-eec0cbb15947",
-   "dbfc4c14-2b57-4542-b4bf-e9d54e2bb9fd",
    "e068b107-cf80-4f07-bcfb-947fd05afaa0",
    "ef013117-4e51-4d60-81e3-6dd78f9cbede",
    "f841d239-18cb-4d8c-9314-f3ffd849cf36"
@@ -447,7 +465,6 @@
   ],
   "Stripe": [
    "7975725",
-   "8029128",
    "8080454",
    "8106775",
    "8174141",
@@ -489,7 +506,6 @@
    "5183756008",
    "5317296008",
    "5373378008",
-   "5414720008",
    "5423707008",
    "5428275008",
    "5431559008",
@@ -502,9 +518,7 @@
    "5490210008",
    "5493825008"
   ],
-  "Haast": [
-   "2e9b6ff7-9564-4f39-a009-0ae9d501b76f"
-  ],
+  "Haast": [],
   "Legora": [
    "045b2b5a-1347-4d37-b1cd-7fe77a60154e",
    "08d0be3f-4212-4627-97d0-b190006a5e33",
@@ -590,6 +604,7 @@
    "5312154007",
    "5313901007",
    "5315097007",
+   "5315217007",
    "5316181007"
   ],
   "Cognition": [
@@ -629,7 +644,6 @@
    "4007692201",
    "4007897201",
    "4008629201",
-   "4008904201",
    "4009540201",
    "4009694201",
    "4009697201",
