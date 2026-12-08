@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T15:44:19+00:00",
+ "generatedAt": "2026-12-08T20:50:21+00:00",
  "sydneyDate": "2026-12-09",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 6,
+ "newCount": 0,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -88,17 +88,17 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 102,
+   "total": 103,
    "australia": 22
   },
   "Airbnb": {
    "status": "ok",
-   "total": 191,
+   "total": 186,
    "australia": 4
   },
   "Stripe": {
    "status": "ok",
-   "total": 738,
+   "total": 737,
    "australia": 19
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 178,
+   "total": 180,
    "australia": 16
   },
   "Haast": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 329,
+   "total": 331,
    "australia": 11
   },
   "Nebius": {
    "status": "ok",
-   "total": 343,
+   "total": 341,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2607,
+   "total": 2614,
    "australia": 66
   },
   "Cognition": {
@@ -142,7 +142,7 @@
   },
   "Neara": {
    "status": "ok",
-   "total": 47,
+   "total": 48,
    "australia": 15
   },
   "Quantium": {
@@ -201,50 +201,7 @@
    "australia": 0
   }
  },
- "newRoles": [
-  {
-   "company": "Macquarie Technology Group",
-   "id": "f09fb79a-4e0d-4c3e-a143-ba89d5fab85b",
-   "title": "CTO - Security and Infrastructure",
-   "location": "2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/f09fb79a-4e0d-4c3e-a143-ba89d5fab85b"
-  },
-  {
-   "company": "Firmus",
-   "id": "5495362008",
-   "title": "Senior Software Engineer, Observability ",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5495362008"
-  },
-  {
-   "company": "Eucalyptus",
-   "id": "4736508005",
-   "title": "CRM Manager",
-   "location": "AU - HQ - NSW",
-   "url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4736508005"
-  },
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4010305201",
-   "title": "Quantum Processor Validation Engineer",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010305201"
-  },
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4010306201",
-   "title": "Quantum Test and Verification Engineer",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010306201"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5315217007",
-   "title": "Senior Recruiter, Deployments Operations",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315217007?gh_jid=5315217007"
-  }
- ],
+ "newRoles": [],
  "openIds": {
   "AirTrunk": [
    "7633479003",
