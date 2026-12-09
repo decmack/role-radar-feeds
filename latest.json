@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T18:06:41+00:00",
+ "generatedAt": "2026-12-09T23:41:36+00:00",
  "sydneyDate": "2026-12-10",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 15,
+ "newCount": 3,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -43,8 +43,8 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 35,
-   "australia": 2
+   "total": 34,
+   "australia": 1
   },
   "PEXA": {
    "status": "ok",
@@ -88,28 +88,28 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 105,
-   "australia": 19
+   "total": 104,
+   "australia": 18
   },
   "Airbnb": {
    "status": "ok",
-   "total": 185,
+   "total": 183,
    "australia": 5
   },
   "Stripe": {
    "status": "ok",
-   "total": 736,
+   "total": 739,
    "australia": 19
   },
   "DoorDash": {
    "status": "ok",
-   "total": 19,
-   "australia": 14
+   "total": 20,
+   "australia": 15
   },
   "Block": {
    "status": "ok",
-   "total": 180,
-   "australia": 15
+   "total": 182,
+   "australia": 16
   },
   "Haast": {
    "status": "ok",
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 328,
+   "total": 330,
    "australia": 11
   },
   "Nebius": {
    "status": "ok",
-   "total": 335,
+   "total": 336,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2636,
-   "australia": 67
+   "total": 2634,
+   "australia": 68
   },
   "Cognition": {
    "status": "ok",
-   "total": 128,
+   "total": 134,
    "australia": 6
   },
   "Neara": {
@@ -152,7 +152,7 @@
   },
   "Lyrebird Health": {
    "status": "ok",
-   "total": 5,
+   "total": 6,
    "australia": 0
   },
   "NEXTDC": {
@@ -203,109 +203,25 @@
  },
  "newRoles": [
   {
-   "company": "AirTrunk",
-   "id": "8223090003",
-   "title": "Director, Legal Transformation",
-   "location": "AirTrunk HQ - North Sydney; North Shore, Sydney",
-   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8223090003"
+   "company": "DoorDash",
+   "id": "8436910",
+   "title": "Field Account Executive, SMB",
+   "location": "Sydney, NSW; Perth, WA; Brisbane, QLD",
+   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8436910"
   },
   {
-   "company": "SiteMinder",
-   "id": "673eda7c-eaa3-43d8-8eee-576c26bab99e",
-   "title": "Senior Talent Acquisition Consultant (Tech/Product) - Temporary Contract",
-   "location": "Sydney | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/SiteMinder/673eda7c-eaa3-43d8-8eee-576c26bab99e"
-  },
-  {
-   "company": "Firmus",
-   "id": "5410248008",
-   "title": "Network Architect",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5410248008"
-  },
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4010310201",
-   "title": "Integration and Yield Engineer, Manufacturing Engineering",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010310201"
-  },
-  {
-   "company": "Airbnb",
-   "id": "8467045",
-   "title": "Law Enforcement Engagement Regional Lead, APAC",
+   "company": "Block",
+   "id": "5498299008",
+   "title": "Sales Enablement Manager",
    "location": "Sydney, Australia",
-   "url": "https://careers.airbnb.com/positions/8467045?gh_jid=8467045"
+   "url": "http://block.xyz/careers/jobs/5498299008?gh_jid=5498299008"
   },
   {
    "company": "Anduril Industries",
-   "id": "5315252007",
-   "title": "Maintenance Coordinator",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315252007?gh_jid=5315252007"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5304310007",
-   "title": "Senior Recruiter, Corporate Technology",
+   "id": "5275748007",
+   "title": "Senior Systems Engineer, Army & NGC2 (Active Clearance)",
    "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304310007?gh_jid=5304310007"
-  },
-  {
-   "company": "Cognition",
-   "id": "d8e0593f-b14c-441d-9bb1-40ad007ac6f8",
-   "title": "GTM Operations APAC - ANZ",
-   "location": "Sydney | Australia",
-   "url": "https://jobs.ashbyhq.com/cognition/d8e0593f-b14c-441d-9bb1-40ad007ac6f8"
-  },
-  {
-   "company": "Quantium",
-   "id": "4004396201",
-   "title": "Lead, Enterprise AI Transformation ",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4004396201"
-  },
-  {
-   "company": "Tyro Payments",
-   "id": "8858287",
-   "title": "Credit Risk Analyst",
-   "location": "Sydney, Australia",
-   "url": "https://careers.tyro.com/jobs/8858287-credit-risk-analyst"
-  },
-  {
-   "company": "Orro Group",
-   "id": "8858043",
-   "title": "Penetration Tester",
-   "location": "Sydney HQ, Sydney, Australia, Melbourne, Brisbane, Brisbane City",
-   "url": "https://orrogroup.teamtailor.com/jobs/8858043-penetration-tester"
-  },
-  {
-   "company": "Pet Circle",
-   "id": "8857415",
-   "title": "Brand Manager (6 month parental leave cover)",
-   "location": "Sydney Office, Sydney, Australia",
-   "url": "https://petcircle-1744336448.teamtailor.com/jobs/8857415-brand-manager-6-month-parental-leave-cover"
-  },
-  {
-   "company": "Pet Circle",
-   "id": "8857311",
-   "title": "Social Media Coordinator (12 month parental leave contact)",
-   "location": "Sydney Office, Sydney, Australia",
-   "url": "https://petcircle-1744336448.teamtailor.com/jobs/8857311-social-media-coordinator-12-month-parental-leave-contact"
-  },
-  {
-   "company": "Pet Circle",
-   "id": "8857306",
-   "title": "Content Designer (6 month contract)",
-   "location": "Sydney Office, Sydney, Australia",
-   "url": "https://petcircle-1744336448.teamtailor.com/jobs/8857306-content-designer-6-month-contract"
-  },
-  {
-   "company": "Pet Circle",
-   "id": "8852155",
-   "title": "CRM Specialist (Maternity leave cover)",
-   "location": "Sydney Office, Sydney, Australia",
-   "url": "https://petcircle-1744336448.teamtailor.com/jobs/8852155-crm-specialist-maternity-leave-cover"
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275748007?gh_jid=5275748007"
   }
  ],
  "openIds": {
@@ -388,8 +304,7 @@
    "f93ebf53-acb2-48a1-8409-2f316b0f743c"
   ],
   "SiteMinder": [
-   "0d233b80-0970-49a5-adf0-dd43c9d5ab19",
-   "673eda7c-eaa3-43d8-8eee-576c26bab99e"
+   "0d233b80-0970-49a5-adf0-dd43c9d5ab19"
   ],
   "PEXA": [],
   "Firmus": [
@@ -509,7 +424,6 @@
    "a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
    "ad759cb7-dde3-40d9-b5e7-fb73c907a668",
    "b5d8ca65-c368-4dae-9e48-307b426e6147",
-   "b8dda96e-f152-49a8-822b-aaa6c178c0db",
    "bcc899bf-ca93-46b2-9490-9c8b61cfbe33",
    "ce864d81-9870-412d-85da-c71538790961",
    "d315f9c5-71d5-4b2c-9de4-eec0cbb15947",
@@ -559,6 +473,7 @@
    "8430688",
    "8432514",
    "8434437",
+   "8436910",
    "8437146"
   ],
   "Block": [
@@ -576,7 +491,8 @@
    "5481774008",
    "5485447008",
    "5490210008",
-   "5493825008"
+   "5493825008",
+   "5498299008"
   ],
   "Haast": [],
   "Legora": [
@@ -641,6 +557,7 @@
    "5267096007",
    "5268176007",
    "5274685007",
+   "5275748007",
    "5275941007",
    "5281238007",
    "5281261007",
