@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T23:41:36+00:00",
- "sydneyDate": "2026-12-10",
+ "generatedAt": "2026-12-10T19:56:13+00:00",
+ "sydneyDate": "2026-12-11",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 3,
+ "newCount": 8,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 71,
+   "total": 72,
    "australia": 25
   },
   "Deputy": {
@@ -19,17 +19,17 @@
   "Q-CTRL": {
    "status": "ok",
    "total": 30,
-   "australia": 12
+   "australia": 13
   },
   "Objective Corporation": {
    "status": "ok",
-   "total": 9,
-   "australia": 8
+   "total": 10,
+   "australia": 9
   },
   "Macquarie Technology Group": {
    "status": "ok",
-   "total": 14,
-   "australia": 13
+   "total": 13,
+   "australia": 12
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
@@ -38,12 +38,12 @@
   },
   "Harrison.ai": {
    "status": "ok",
-   "total": 10,
-   "australia": 2
+   "total": 8,
+   "australia": 1
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 34,
+   "total": 32,
    "australia": 1
   },
   "PEXA": {
@@ -58,7 +58,7 @@
   },
   "First Focus": {
    "status": "ok",
-   "total": 43,
+   "total": 45,
    "australia": 1
   },
   "Rokt": {
@@ -73,7 +73,7 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 74,
+   "total": 75,
    "australia": 20
   },
   "Silicon Quantum Computing": {
@@ -83,23 +83,23 @@
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 47,
-   "australia": 17
+   "total": 46,
+   "australia": 16
   },
   "Xero": {
    "status": "ok",
-   "total": 104,
-   "australia": 18
+   "total": 102,
+   "australia": 19
   },
   "Airbnb": {
    "status": "ok",
-   "total": 183,
+   "total": 184,
    "australia": 5
   },
   "Stripe": {
    "status": "ok",
-   "total": 739,
-   "australia": 19
+   "total": 726,
+   "australia": 20
   },
   "DoorDash": {
    "status": "ok",
@@ -109,7 +109,7 @@
   "Block": {
    "status": "ok",
    "total": 182,
-   "australia": 16
+   "australia": 15
   },
   "Haast": {
    "status": "ok",
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 330,
+   "total": 328,
    "australia": 11
   },
   "Nebius": {
    "status": "ok",
-   "total": 336,
+   "total": 333,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2634,
+   "total": 2646,
    "australia": 68
   },
   "Cognition": {
@@ -142,23 +142,23 @@
   },
   "Neara": {
    "status": "ok",
-   "total": 47,
-   "australia": 15
+   "total": 48,
+   "australia": 16
   },
   "Quantium": {
    "status": "ok",
-   "total": 29,
-   "australia": 16
+   "total": 30,
+   "australia": 17
   },
   "Lyrebird Health": {
    "status": "ok",
-   "total": 6,
+   "total": 7,
    "australia": 0
   },
   "NEXTDC": {
    "status": "ok",
-   "total": 14,
-   "australia": 7
+   "total": 13,
+   "australia": 6
   },
   "Presien": {
    "status": "ok",
@@ -172,12 +172,12 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 20,
+   "total": 19,
    "australia": 10
   },
   "Orro Group": {
    "status": "ok",
-   "total": 13,
+   "total": 12,
    "australia": 4
   },
   "Pet Circle": {
@@ -197,31 +197,66 @@
   },
   "Global Switch": {
    "status": "ok",
-   "total": 16,
+   "total": 17,
    "australia": 0
   }
  },
  "newRoles": [
   {
-   "company": "DoorDash",
-   "id": "8436910",
-   "title": "Field Account Executive, SMB",
-   "location": "Sydney, NSW; Perth, WA; Brisbane, QLD",
-   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8436910"
-  },
-  {
-   "company": "Block",
-   "id": "5498299008",
-   "title": "Sales Enablement Manager",
-   "location": "Sydney, Australia",
-   "url": "http://block.xyz/careers/jobs/5498299008?gh_jid=5498299008"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5275748007",
-   "title": "Senior Systems Engineer, Army & NGC2 (Active Clearance)",
+   "company": "Q-CTRL",
+   "id": "a3564d61-af35-487c-ac15-e36ad1aafde2",
+   "title": "Senior Staff Research Scientist — Quantum Algorithms & Fault-Tolerant Applications",
    "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275748007?gh_jid=5275748007"
+   "url": "https://jobs.lever.co/q-ctrl/a3564d61-af35-487c-ac15-e36ad1aafde2"
+  },
+  {
+   "company": "Objective Corporation",
+   "id": "bc3aeea3-4e1c-47aa-a7ce-13443d41add1",
+   "title": "Business Development Director",
+   "location": "Melbourne | Sydney",
+   "url": "https://jobs.lever.co/objective/bc3aeea3-4e1c-47aa-a7ce-13443d41add1"
+  },
+  {
+   "company": "Xero",
+   "id": "f1930bea-fb65-4949-a081-2413d4281f17",
+   "title": "Affiliates Manager",
+   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/f1930bea-fb65-4949-a081-2413d4281f17"
+  },
+  {
+   "company": "Stripe",
+   "id": "8431965",
+   "title": "Account Executive, Enterprise Marketplaces (Grower)",
+   "location": "Remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8431965"
+  },
+  {
+   "company": "DoorDash",
+   "id": "8232996",
+   "title": "Associate Manager, Growth Marketing ANZ (Dasher)",
+   "location": "Sydney, NSW; Melbourne, VIC",
+   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8232996"
+  },
+  {
+   "company": "Neara",
+   "id": "60d79092-d72f-458b-9eff-73ab9b4adc85",
+   "title": "Product Data Scientist",
+   "location": "Australia Remote | Australia",
+   "url": "https://jobs.ashbyhq.com/neara/60d79092-d72f-458b-9eff-73ab9b4adc85"
+  },
+  {
+   "company": "Quantium",
+   "id": "4010092201",
+   "title": "Senior Business Applications Engineer",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4010092201"
+  },
+  {
+   "company": "Nuix",
+   "id": "8864639",
+   "title": "Pre-Sales Consultant",
+   "location": "Sydney (AU), Sydney, Australia",
+   "url": "https://careers.nuix.com/jobs/8864639-pre-sales-consultant"
   }
  ],
  "openIds": {
@@ -263,6 +298,7 @@
    "831dfe64-8d6c-4b9f-a4a9-081dfbdcf472",
    "876f51d6-7e6c-410f-8fcb-b5dd31a4c107",
    "9fdb655f-6d02-44d6-8871-f28d18d2e253",
+   "a3564d61-af35-487c-ac15-e36ad1aafde2",
    "a3911edb-d50d-4151-af5c-791495e897d3",
    "c37ecfcd-a083-496e-bffa-d31f9473bec1",
    "c415bb14-9895-4e9e-b294-2a66c905561e",
@@ -275,6 +311,7 @@
    "2bd11560-d0a6-4947-89b2-91bfb7a2e097",
    "9b5d194a-fb03-4f16-a6f5-a7112548ca8b",
    "9f5190e5-1186-4838-bef4-e0c285a0f1a8",
+   "bc3aeea3-4e1c-47aa-a7ce-13443d41add1",
    "c7568f5f-dc2b-412f-bee0-9b8182f2efb8",
    "c7c8f875-5e32-43af-ae5f-d1107c8a3974",
    "ec91cce4-a9b0-4386-9495-4400f1a72a49"
@@ -289,7 +326,6 @@
    "9b61b73e-7fcf-4ac9-a221-a3b6aa3b93f2",
    "b5c7c81f-c961-4605-9c2b-01c6fa908b07",
    "d2da8d92-a2e2-4702-95b5-02a06d0eb0f3",
-   "d5cc9e79-acfd-4a2b-8fff-8e09786897d7",
    "e231d96a-44ef-4e02-a952-311272a62954",
    "e6df010f-441e-4061-9799-fc62385d0598",
    "f09fb79a-4e0d-4c3e-a143-ba89d5fab85b"
@@ -300,8 +336,7 @@
    "aa6353e6-0db4-4d0d-a090-d3ef32927436"
   ],
   "Harrison.ai": [
-   "f8a1eddc-ca1a-4ad6-b85f-ca9ee50a7605",
-   "f93ebf53-acb2-48a1-8409-2f316b0f743c"
+   "f8a1eddc-ca1a-4ad6-b85f-ca9ee50a7605"
   ],
   "SiteMinder": [
    "0d233b80-0970-49a5-adf0-dd43c9d5ab19"
@@ -403,7 +438,6 @@
    "B42D9810BF",
    "B7A4A71774",
    "B9D5078003",
-   "C0CE6208F9",
    "C7E86CA821",
    "C982410A4F",
    "D864A113B5",
@@ -429,6 +463,7 @@
    "d315f9c5-71d5-4b2c-9de4-eec0cbb15947",
    "e068b107-cf80-4f07-bcfb-947fd05afaa0",
    "ef013117-4e51-4d60-81e3-6dd78f9cbede",
+   "f1930bea-fb65-4949-a081-2413d4281f17",
    "f841d239-18cb-4d8c-9314-f3ffd849cf36"
   ],
   "Airbnb": [
@@ -457,6 +492,7 @@
    "8351500",
    "8352148",
    "8355353",
+   "8431965",
    "8440260"
   ],
   "DoorDash": [
@@ -466,6 +502,7 @@
    "7195841",
    "7518634",
    "7821986",
+   "8232996",
    "8279393",
    "8301351",
    "8385487",
@@ -473,12 +510,10 @@
    "8430688",
    "8432514",
    "8434437",
-   "8436910",
    "8437146"
   ],
   "Block": [
    "4983725008",
-   "5043053008",
    "5183756008",
    "5317296008",
    "5373378008",
@@ -604,6 +639,7 @@
    "357478aa-cfae-42c0-b2b9-b90dd9be1e38",
    "42e1da92-26a4-44ff-87c4-d6295de17fb8",
    "5d5bc539-94cc-46dc-b3cb-8336e03e6378",
+   "60d79092-d72f-458b-9eff-73ab9b4adc85",
    "7542aea3-0d9c-4f22-8727-eeb1b720084c",
    "7e8276c4-3d97-439c-8975-59ccf1884a2d",
    "ac079d90-5bbc-4fb1-8b26-8356cc0a2b29",
@@ -626,12 +662,12 @@
    "4009540201",
    "4009694201",
    "4009697201",
-   "4010088201"
+   "4010088201",
+   "4010092201"
   ],
   "Lyrebird Health": [],
   "NEXTDC": [
    "744000157981221",
-   "744000159746959",
    "744000160124819",
    "744000160125310",
    "744000160543109",
@@ -650,7 +686,6 @@
   ],
   "Nuix": [
    "8093595",
-   "8093715",
    "8202008",
    "8263046",
    "8294799",
@@ -658,7 +693,8 @@
    "8620788",
    "8744561",
    "8785751",
-   "8817616"
+   "8817616",
+   "8864639"
   ],
   "Orro Group": [
    "8686294",
