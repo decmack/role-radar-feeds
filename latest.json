@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-11T01:59:07+00:00",
- "sydneyDate": "2026-12-11",
+ "generatedAt": "2026-12-11T21:07:05+00:00",
+ "sydneyDate": "2026-12-12",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 6,
+ "newCount": 1,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -18,8 +18,8 @@
   },
   "Q-CTRL": {
    "status": "ok",
-   "total": 30,
-   "australia": 13
+   "total": 29,
+   "australia": 12
   },
   "Objective Corporation": {
    "status": "ok",
@@ -43,7 +43,7 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 32,
+   "total": 31,
    "australia": 1
   },
   "PEXA": {
@@ -53,12 +53,12 @@
   },
   "Firmus": {
    "status": "ok",
-   "total": 74,
+   "total": 75,
    "australia": 35
   },
   "First Focus": {
    "status": "ok",
-   "total": 40,
+   "total": 34,
    "australia": 1
   },
   "Rokt": {
@@ -83,22 +83,22 @@
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 47,
+   "total": 48,
    "australia": 16
   },
   "Xero": {
    "status": "ok",
-   "total": 101,
+   "total": 97,
    "australia": 19
   },
   "Airbnb": {
    "status": "ok",
-   "total": 179,
+   "total": 178,
    "australia": 5
   },
   "Stripe": {
    "status": "ok",
-   "total": 726,
+   "total": 731,
    "australia": 20
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 183,
+   "total": 187,
    "australia": 17
   },
   "Haast": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 326,
+   "total": 333,
    "australia": 11
   },
   "Nebius": {
    "status": "ok",
-   "total": 333,
+   "total": 329,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2643,
+   "total": 2640,
    "australia": 70
   },
   "Cognition": {
@@ -157,7 +157,7 @@
   },
   "NEXTDC": {
    "status": "ok",
-   "total": 13,
+   "total": 12,
    "australia": 6
   },
   "Presien": {
@@ -167,8 +167,8 @@
   },
   "Tyro Payments": {
    "status": "ok",
-   "total": 8,
-   "australia": 7
+   "total": 9,
+   "australia": 8
   },
   "Nuix": {
    "status": "ok",
@@ -203,46 +203,11 @@
  },
  "newRoles": [
   {
-   "company": "Block",
-   "id": "5508421008",
-   "title": "Relationship Manager, SMB ",
+   "company": "Tyro Payments",
+   "id": "8869749",
+   "title": "Key Account Manager",
    "location": "Sydney, Australia",
-   "url": "http://block.xyz/careers/jobs/5508421008?gh_jid=5508421008"
-  },
-  {
-   "company": "Block",
-   "id": "5508144008",
-   "title": "Strategic Account Manager",
-   "location": "Sydney, Australia",
-   "url": "http://block.xyz/careers/jobs/5508144008?gh_jid=5508144008"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5323914007",
-   "title": "Electrical Team Lead",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323914007?gh_jid=5323914007"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5324068007",
-   "title": "Senior Manager, Corporate Technology (APAC)",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324068007?gh_jid=5324068007"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5323790007",
-   "title": "Technical Recruiter, Hardware - Air Dominance and Strike (Contract)",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323790007?gh_jid=5323790007"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5323795007",
-   "title": "Technical Recruiter, Software - Air Dominance and Strike (Contract)",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323795007?gh_jid=5323795007"
+   "url": "https://careers.tyro.com/jobs/8869749-key-account-manager"
   }
  ],
  "openIds": {
@@ -283,7 +248,6 @@
    "25250563-f715-4692-b706-e9dacf22e026",
    "831dfe64-8d6c-4b9f-a4a9-081dfbdcf472",
    "876f51d6-7e6c-410f-8fcb-b5dd31a4c107",
-   "9fdb655f-6d02-44d6-8871-f28d18d2e253",
    "a3564d61-af35-487c-ac15-e36ad1aafde2",
    "a3911edb-d50d-4151-af5c-791495e897d3",
    "c37ecfcd-a083-496e-bffa-d31f9473bec1",
@@ -670,7 +634,8 @@
    "8758695",
    "8797329",
    "8822893",
-   "8858287"
+   "8858287",
+   "8869749"
   ],
   "Nuix": [
    "8093595",
