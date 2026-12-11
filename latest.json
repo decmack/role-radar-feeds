@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-10T19:56:13+00:00",
+ "generatedAt": "2026-12-11T01:59:07+00:00",
  "sydneyDate": "2026-12-11",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 8,
+ "newCount": 6,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -58,7 +58,7 @@
   },
   "First Focus": {
    "status": "ok",
-   "total": 45,
+   "total": 40,
    "australia": 1
   },
   "Rokt": {
@@ -83,17 +83,17 @@
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 46,
+   "total": 47,
    "australia": 16
   },
   "Xero": {
    "status": "ok",
-   "total": 102,
+   "total": 101,
    "australia": 19
   },
   "Airbnb": {
    "status": "ok",
-   "total": 184,
+   "total": 179,
    "australia": 5
   },
   "Stripe": {
@@ -103,13 +103,13 @@
   },
   "DoorDash": {
    "status": "ok",
-   "total": 20,
+   "total": 21,
    "australia": 15
   },
   "Block": {
    "status": "ok",
-   "total": 182,
-   "australia": 15
+   "total": 183,
+   "australia": 17
   },
   "Haast": {
    "status": "ok",
@@ -118,7 +118,7 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 328,
+   "total": 326,
    "australia": 11
   },
   "Nebius": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2646,
-   "australia": 68
+   "total": 2643,
+   "australia": 70
   },
   "Cognition": {
    "status": "ok",
-   "total": 134,
+   "total": 136,
    "australia": 6
   },
   "Neara": {
@@ -147,8 +147,8 @@
   },
   "Quantium": {
    "status": "ok",
-   "total": 30,
-   "australia": 17
+   "total": 28,
+   "australia": 15
   },
   "Lyrebird Health": {
    "status": "ok",
@@ -203,60 +203,46 @@
  },
  "newRoles": [
   {
-   "company": "Q-CTRL",
-   "id": "a3564d61-af35-487c-ac15-e36ad1aafde2",
-   "title": "Senior Staff Research Scientist — Quantum Algorithms & Fault-Tolerant Applications",
+   "company": "Block",
+   "id": "5508421008",
+   "title": "Relationship Manager, SMB ",
+   "location": "Sydney, Australia",
+   "url": "http://block.xyz/careers/jobs/5508421008?gh_jid=5508421008"
+  },
+  {
+   "company": "Block",
+   "id": "5508144008",
+   "title": "Strategic Account Manager",
+   "location": "Sydney, Australia",
+   "url": "http://block.xyz/careers/jobs/5508144008?gh_jid=5508144008"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5323914007",
+   "title": "Electrical Team Lead",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323914007?gh_jid=5323914007"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5324068007",
+   "title": "Senior Manager, Corporate Technology (APAC)",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324068007?gh_jid=5324068007"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5323790007",
+   "title": "Technical Recruiter, Hardware - Air Dominance and Strike (Contract)",
    "location": "Remote",
-   "url": "https://jobs.lever.co/q-ctrl/a3564d61-af35-487c-ac15-e36ad1aafde2"
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323790007?gh_jid=5323790007"
   },
   {
-   "company": "Objective Corporation",
-   "id": "bc3aeea3-4e1c-47aa-a7ce-13443d41add1",
-   "title": "Business Development Director",
-   "location": "Melbourne | Sydney",
-   "url": "https://jobs.lever.co/objective/bc3aeea3-4e1c-47aa-a7ce-13443d41add1"
-  },
-  {
-   "company": "Xero",
-   "id": "f1930bea-fb65-4949-a081-2413d4281f17",
-   "title": "Affiliates Manager",
-   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/f1930bea-fb65-4949-a081-2413d4281f17"
-  },
-  {
-   "company": "Stripe",
-   "id": "8431965",
-   "title": "Account Executive, Enterprise Marketplaces (Grower)",
+   "company": "Anduril Industries",
+   "id": "5323795007",
+   "title": "Technical Recruiter, Software - Air Dominance and Strike (Contract)",
    "location": "Remote",
-   "url": "https://stripe.com/jobs/search?gh_jid=8431965"
-  },
-  {
-   "company": "DoorDash",
-   "id": "8232996",
-   "title": "Associate Manager, Growth Marketing ANZ (Dasher)",
-   "location": "Sydney, NSW; Melbourne, VIC",
-   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8232996"
-  },
-  {
-   "company": "Neara",
-   "id": "60d79092-d72f-458b-9eff-73ab9b4adc85",
-   "title": "Product Data Scientist",
-   "location": "Australia Remote | Australia",
-   "url": "https://jobs.ashbyhq.com/neara/60d79092-d72f-458b-9eff-73ab9b4adc85"
-  },
-  {
-   "company": "Quantium",
-   "id": "4010092201",
-   "title": "Senior Business Applications Engineer",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4010092201"
-  },
-  {
-   "company": "Nuix",
-   "id": "8864639",
-   "title": "Pre-Sales Consultant",
-   "location": "Sydney (AU), Sydney, Australia",
-   "url": "https://careers.nuix.com/jobs/8864639-pre-sales-consultant"
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323795007?gh_jid=5323795007"
   }
  ],
  "openIds": {
@@ -527,7 +513,9 @@
    "5485447008",
    "5490210008",
    "5493825008",
-   "5498299008"
+   "5498299008",
+   "5508144008",
+   "5508421008"
   ],
   "Haast": [],
   "Legora": [
@@ -583,7 +571,6 @@
    "5206617007",
    "5209970007",
    "5210043007",
-   "5216647007",
    "5229521007",
    "5241796007",
    "5246828007",
@@ -609,7 +596,6 @@
    "5295926007",
    "5298282007",
    "5298294007",
-   "5299201007",
    "5304310007",
    "5309824007",
    "5310639007",
@@ -618,7 +604,11 @@
    "5315097007",
    "5315217007",
    "5315252007",
-   "5316181007"
+   "5316181007",
+   "5323790007",
+   "5323795007",
+   "5323914007",
+   "5324068007"
   ],
   "Cognition": [
    "42be09bc-f25a-4b4b-8b78-d247d773d126",
@@ -649,9 +639,7 @@
   "Quantium": [
    "4004396201",
    "4006215201",
-   "4006250201",
    "4006746201",
-   "4006762201",
    "4006772201",
    "4007084201",
    "4007107201",
