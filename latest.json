@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-11T21:07:05+00:00",
+ "generatedAt": "2026-12-12T01:53:06+00:00",
  "sydneyDate": "2026-12-12",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 1,
+ "newCount": 0,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -88,17 +88,17 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 97,
+   "total": 95,
    "australia": 19
   },
   "Airbnb": {
    "status": "ok",
-   "total": 178,
+   "total": 179,
    "australia": 5
   },
   "Stripe": {
    "status": "ok",
-   "total": 731,
+   "total": 733,
    "australia": 20
   },
   "DoorDash": {
@@ -132,13 +132,13 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2640,
+   "total": 2637,
    "australia": 70
   },
   "Cognition": {
    "status": "ok",
-   "total": 136,
-   "australia": 6
+   "total": 146,
+   "australia": 5
   },
   "Neara": {
    "status": "ok",
@@ -201,15 +201,7 @@
    "australia": 0
   }
  },
- "newRoles": [
-  {
-   "company": "Tyro Payments",
-   "id": "8869749",
-   "title": "Key Account Manager",
-   "location": "Sydney, Australia",
-   "url": "https://careers.tyro.com/jobs/8869749-key-account-manager"
-  }
- ],
+ "newRoles": [],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -578,7 +570,6 @@
    "42be09bc-f25a-4b4b-8b78-d247d773d126",
    "4bf50602-b880-40d2-9c8c-18d4372a8b02",
    "8e4c141b-ca44-459d-a842-474f6e090da1",
-   "bcb56d79-24fd-46f9-8719-d389a3641f40",
    "d5268384-d994-46aa-ac20-e1aee1ffa550",
    "d8e0593f-b14c-441d-9bb1-40ad007ac6f8"
   ],
