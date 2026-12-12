@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T01:53:06+00:00",
- "sydneyDate": "2026-12-12",
+ "generatedAt": "2026-12-12T19:53:07+00:00",
+ "sydneyDate": "2026-12-13",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
@@ -118,7 +118,7 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 333,
+   "total": 332,
    "australia": 11
   },
   "Nebius": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2637,
+   "total": 2635,
    "australia": 70
   },
   "Cognition": {
    "status": "ok",
-   "total": 146,
+   "total": 147,
    "australia": 5
   },
   "Neara": {
