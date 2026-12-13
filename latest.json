@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T19:53:07+00:00",
+ "generatedAt": "2026-12-13T00:31:10+00:00",
  "sydneyDate": "2026-12-13",
  "baseline": false,
  "feedsOk": 38,
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 733,
+   "total": 732,
    "australia": 20
   },
   "DoorDash": {
@@ -142,7 +142,7 @@
   },
   "Neara": {
    "status": "ok",
-   "total": 48,
+   "total": 49,
    "australia": 16
   },
   "Quantium": {
