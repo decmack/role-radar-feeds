@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T00:31:10+00:00",
- "sydneyDate": "2026-12-13",
+ "generatedAt": "2026-12-13T19:18:07+00:00",
+ "sydneyDate": "2026-12-14",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
@@ -73,13 +73,13 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 75,
-   "australia": 20
+   "total": 76,
+   "australia": 19
   },
   "Silicon Quantum Computing": {
    "status": "ok",
-   "total": 13,
-   "australia": 13
+   "total": 12,
+   "australia": 12
   },
   "CDC Data Centres": {
    "status": "ok",
@@ -88,7 +88,7 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 95,
+   "total": 94,
    "australia": 19
   },
   "Airbnb": {
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 732,
+   "total": 731,
    "australia": 20
   },
   "DoorDash": {
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 329,
+   "total": 330,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -334,7 +334,6 @@
   ],
   "Eucalyptus": [
    "4709366005",
-   "4732639005",
    "4736508005",
    "4736964005",
    "4738290005",
@@ -361,7 +360,6 @@
    "4005904201",
    "4005906201",
    "4005907201",
-   "4007744201",
    "4008605201",
    "4010249201",
    "4010260201",
