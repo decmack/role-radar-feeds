@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T15:30:10+00:00",
+ "generatedAt": "2026-12-16T19:07:26+00:00",
  "sydneyDate": "2026-12-17",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 5,
+ "newCount": 0,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -93,7 +93,7 @@
   },
   "Airbnb": {
    "status": "ok",
-   "total": 173,
+   "total": 175,
    "australia": 3
   },
   "Stripe": {
@@ -118,7 +118,7 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 333,
+   "total": 332,
    "australia": 9
   },
   "Nebius": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2607,
-   "australia": 65
+   "total": 2612,
+   "australia": 64
   },
   "Cognition": {
    "status": "ok",
-   "total": 176,
+   "total": 179,
    "australia": 8
   },
   "Neara": {
@@ -172,7 +172,7 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 14,
+   "total": 16,
    "australia": 8
   },
   "Orro Group": {
@@ -201,43 +201,7 @@
    "australia": 0
   }
  },
- "newRoles": [
-  {
-   "company": "CDC Data Centres",
-   "id": "03A880437B",
-   "title": "Security Assurance Lead (Government)",
-   "location": "Eastern Creek, New South Wales, Australia",
-   "url": "https://apply.workable.com/j/03A880437B"
-  },
-  {
-   "company": "CDC Data Centres",
-   "id": "AB049FD1FF",
-   "title": "Technical Security Design Specialist",
-   "location": "Eastern Creek, New South Wales, Australia",
-   "url": "https://apply.workable.com/j/AB049FD1FF"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5297008007",
-   "title": "Product Support Engineer",
-   "location": "Perth, Western Australia, Australia; Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297008007?gh_jid=5297008007"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5328213007",
-   "title": "Senior Product Support Engineer",
-   "location": "Perth, Western Australia, Australia; Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328213007?gh_jid=5328213007"
-  },
-  {
-   "company": "Neara",
-   "id": "7000abfd-41d4-4b31-a258-349aaca72707",
-   "title": "Product Designer",
-   "location": "Sydney | Sydney | NSW | Australia",
-   "url": "https://jobs.ashbyhq.com/neara/7000abfd-41d4-4b31-a258-349aaca72707"
-  }
- ],
+ "newRoles": [],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -585,7 +549,6 @@
    "5298294007",
    "5304310007",
    "5310639007",
-   "5312154007",
    "5313901007",
    "5315097007",
    "5315217007",
