@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T05:38:44+00:00",
- "sydneyDate": "2026-12-15",
+ "generatedAt": "2026-12-16T00:34:17+00:00",
+ "sydneyDate": "2026-12-16",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 17,
+ "newCount": 8,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -53,7 +53,7 @@
   },
   "Firmus": {
    "status": "ok",
-   "total": 73,
+   "total": 74,
    "australia": 33
   },
   "First Focus": {
@@ -83,32 +83,32 @@
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 49,
+   "total": 48,
    "australia": 16
   },
   "Xero": {
    "status": "ok",
-   "total": 92,
-   "australia": 18
+   "total": 91,
+   "australia": 19
   },
   "Airbnb": {
    "status": "ok",
-   "total": 177,
-   "australia": 5
+   "total": 172,
+   "australia": 3
   },
   "Stripe": {
    "status": "ok",
    "total": 735,
-   "australia": 20
+   "australia": 21
   },
   "DoorDash": {
    "status": "ok",
-   "total": 21,
-   "australia": 15
+   "total": 24,
+   "australia": 17
   },
   "Block": {
    "status": "ok",
-   "total": 181,
+   "total": 176,
    "australia": 16
   },
   "Haast": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 330,
-   "australia": 11
+   "total": 334,
+   "australia": 9
   },
   "Nebius": {
    "status": "ok",
-   "total": 331,
+   "total": 332,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,13 +132,13 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2627,
-   "australia": 66
+   "total": 2610,
+   "australia": 65
   },
   "Cognition": {
    "status": "ok",
-   "total": 156,
-   "australia": 9
+   "total": 159,
+   "australia": 8
   },
   "Neara": {
    "status": "ok",
@@ -167,12 +167,12 @@
   },
   "Tyro Payments": {
    "status": "ok",
-   "total": 9,
-   "australia": 8
+   "total": 8,
+   "australia": 7
   },
   "Nuix": {
    "status": "ok",
-   "total": 16,
+   "total": 15,
    "australia": 8
   },
   "Orro Group": {
@@ -187,8 +187,8 @@
   },
   "Koala": {
    "status": "ok",
-   "total": 11,
-   "australia": 4
+   "total": 10,
+   "australia": 3
   },
   "DiUS": {
    "status": "ok",
@@ -197,129 +197,66 @@
   },
   "Global Switch": {
    "status": "ok",
-   "total": 14,
+   "total": 15,
    "australia": 0
   }
  },
  "newRoles": [
   {
-   "company": "AirTrunk",
-   "id": "8216823003",
-   "title": "Associate Manager, Procurement",
-   "location": "AirTrunk HQ - North Sydney; North Shore, Sydney",
-   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8216823003"
+   "company": "Xero",
+   "id": "98f2414b-92cd-4dd6-812d-6097e89b3c58",
+   "title": "Senior Engineer - ML & AI Systems",
+   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/98f2414b-92cd-4dd6-812d-6097e89b3c58"
   },
   {
-   "company": "Macquarie Technology Group",
-   "id": "06414716-7656-47e7-ac5a-ceee118d4c06",
-   "title": "Contracts Manager",
-   "location": "Macquarie Park, NSW 2113 | 2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/06414716-7656-47e7-ac5a-ceee118d4c06"
+   "company": "Xero",
+   "id": "9f3311a1-85b3-4877-a720-f9c6db3af6a1",
+   "title": "Senior Software Engineer - ML & AI (AI Products)",
+   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/9f3311a1-85b3-4877-a720-f9c6db3af6a1"
   },
   {
-   "company": "Macquarie Technology Group",
-   "id": "c392e7c6-c5a6-4492-aede-e3df10698a2a",
-   "title": "Controls Engineer",
-   "location": "Macquarie Park, NSW 2113",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/c392e7c6-c5a6-4492-aede-e3df10698a2a"
+   "company": "Xero",
+   "id": "bd8165bf-7d39-4879-95df-0ae1b4155f2e",
+   "title": "Senior Engineer - Machine Learning",
+   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/bd8165bf-7d39-4879-95df-0ae1b4155f2e"
   },
   {
-   "company": "Macquarie Technology Group",
-   "id": "951ad3c3-dc1c-421c-9eaf-4a2f9e3f7a6b",
-   "title": "Engineering Manager (Electrical)",
-   "location": "Macquarie Park, NSW 2113",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/951ad3c3-dc1c-421c-9eaf-4a2f9e3f7a6b"
+   "company": "Stripe",
+   "id": "8466019",
+   "title": "Commercial Counsel",
+   "location": "Singapore , Dublin , Australia , Tokyo",
+   "url": "https://stripe.com/jobs/search?gh_jid=8466019"
   },
   {
-   "company": "Macquarie Technology Group",
-   "id": "d1fc59be-f2bc-450e-ba4f-e216f9d8f5fa",
-   "title": "Head of Security",
-   "location": "2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/d1fc59be-f2bc-450e-ba4f-e216f9d8f5fa"
+   "company": "DoorDash",
+   "id": "8484719",
+   "title": "Account Executive, Enterprise Ad Sales - CPG",
+   "location": "Melbourne, VIC, Sydney, NSW",
+   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8484719"
   },
   {
-   "company": "Macquarie Technology Group",
-   "id": "c7f0a69e-a7a7-43d5-9c00-88f1d24b6963",
-   "title": "Mechanical Engineer",
-   "location": "Macquarie Park, NSW 2113",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/c7f0a69e-a7a7-43d5-9c00-88f1d24b6963"
+   "company": "DoorDash",
+   "id": "8485778",
+   "title": "Field Account Executive, SMB",
+   "location": "Sydney, NSW; Perth, Western Australia; Brisbane, QLD",
+   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8485778"
   },
   {
-   "company": "Macquarie Technology Group",
-   "id": "35faf7ae-ff5e-4133-9fb2-e79e03b6ecaf",
-   "title": "Systems Architect",
-   "location": "Macquarie Park, NSW 2113",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/35faf7ae-ff5e-4133-9fb2-e79e03b6ecaf"
+   "company": "Block",
+   "id": "5511920008",
+   "title": "Retail Partner Manager",
+   "location": "Sydney, Australia",
+   "url": "http://block.xyz/careers/jobs/5511920008?gh_jid=5511920008"
   },
   {
-   "company": "Anduril Industries",
-   "id": "5326463007",
-   "title": "Senior Technical Recruiter",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326463007?gh_jid=5326463007"
-  },
-  {
-   "company": "Cognition",
-   "id": "ef762983-d770-4fd2-9eae-181c9fb787fb",
-   "title": "Regional Vice President of Sales (ANZ)",
-   "location": "Sydney | Melbourne | Australia",
-   "url": "https://jobs.ashbyhq.com/cognition/ef762983-d770-4fd2-9eae-181c9fb787fb"
-  },
-  {
-   "company": "Cognition",
-   "id": "1befc7f8-e2a5-44f4-ad46-0c0b8e5f1e3b",
-   "title": "Regional Sales Director, Majors (ANZ)",
-   "location": "Sydney | Melbourne | Australia",
-   "url": "https://jobs.ashbyhq.com/cognition/1befc7f8-e2a5-44f4-ad46-0c0b8e5f1e3b"
-  },
-  {
-   "company": "Cognition",
-   "id": "b2228333-0aef-4ca3-806d-9592120fcf29",
-   "title": "Regional Sales Director, Public Sector (ANZ)",
-   "location": "Sydney | Melbourne | Australia",
-   "url": "https://jobs.ashbyhq.com/cognition/b2228333-0aef-4ca3-806d-9592120fcf29"
-  },
-  {
-   "company": "Cognition",
-   "id": "77b3f474-7876-458c-aff6-6d9ab29f6bf5",
-   "title": "Regional Sales Director, Enterprise (ANZ)",
-   "location": "Sydney | Melbourne | Australia",
-   "url": "https://jobs.ashbyhq.com/cognition/77b3f474-7876-458c-aff6-6d9ab29f6bf5"
-  },
-  {
-   "company": "Cognition",
-   "id": "471a258c-8d3e-4be9-8597-fda98c739eed",
-   "title": "Account Director, Enterprise (ANZ)",
-   "location": "Sydney | Melbourne | Australia",
-   "url": "https://jobs.ashbyhq.com/cognition/471a258c-8d3e-4be9-8597-fda98c739eed"
-  },
-  {
-   "company": "Cognition",
-   "id": "19c8ce3e-e867-43ae-a8ff-2653aac51681",
-   "title": "Account Director, Majors (ANZ)",
-   "location": "Sydney | Melbourne | Australia",
-   "url": "https://jobs.ashbyhq.com/cognition/19c8ce3e-e867-43ae-a8ff-2653aac51681"
-  },
-  {
-   "company": "Nuix",
-   "id": "8886402",
-   "title": "Customer Success Manager - Financial Services",
-   "location": "Sydney (AU), Sydney, Australia",
-   "url": "https://careers.nuix.com/jobs/8886402-customer-success-manager-financial-services"
-  },
-  {
-   "company": "Pet Circle",
-   "id": "8885945",
-   "title": "Customer Specialist (Call Center - Remote)",
-   "location": "Sydney (Remote), Sydney, Australia",
-   "url": "https://petcircle-1744336448.teamtailor.com/jobs/8885945-customer-specialist-call-center-remote"
-  },
-  {
-   "company": "Koala",
-   "id": "8885771",
-   "title": "Senior Creative Strategist",
-   "location": "Sydney, Alexandria, Australia",
-   "url": "https://careers.koala.com/jobs/8885771-senior-creative-strategist"
+   "company": "Nebius",
+   "id": "5079282101",
+   "title": "Site Selection Manager, Australasia",
+   "location": "Sydney, Australia",
+   "url": "https://careers.nebius.com/?gh_jid=5079282101"
   }
  ],
  "openIds": {
@@ -516,23 +453,22 @@
    "21751d35-7851-4c2d-a2ab-1ac68cfcdcec",
    "2ed8d301-092a-4717-92c1-39568e06e7c6",
    "4208d853-f717-4cae-bbc1-126275760ecf",
-   "4f9a785e-0cd4-4e96-ba9e-d0cccc2e29e5",
    "61a20e41-cd05-4637-951d-34737c8e17eb",
    "989f4292-f94c-48e2-9094-cdeba8c79578",
+   "98f2414b-92cd-4dd6-812d-6097e89b3c58",
    "9eef7111-d180-4e9e-a3df-f5f36f8b61f8",
+   "9f3311a1-85b3-4877-a720-f9c6db3af6a1",
    "a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
    "ad759cb7-dde3-40d9-b5e7-fb73c907a668",
    "b5d8ca65-c368-4dae-9e48-307b426e6147",
-   "ce864d81-9870-412d-85da-c71538790961",
+   "bd8165bf-7d39-4879-95df-0ae1b4155f2e",
    "d315f9c5-71d5-4b2c-9de4-eec0cbb15947",
    "ef013117-4e51-4d60-81e3-6dd78f9cbede",
    "f1930bea-fb65-4949-a081-2413d4281f17",
    "f841d239-18cb-4d8c-9314-f3ffd849cf36"
   ],
   "Airbnb": [
-   "7107054",
    "7587869",
-   "7662244",
    "8377478",
    "8467045"
   ],
@@ -556,7 +492,8 @@
    "8352148",
    "8355353",
    "8431965",
-   "8440260"
+   "8440260",
+   "8466019"
   ],
   "DoorDash": [
    "7123179",
@@ -573,10 +510,11 @@
    "8430688",
    "8432514",
    "8434437",
-   "8437146"
+   "8437146",
+   "8484719",
+   "8485778"
   ],
   "Block": [
-   "4983725008",
    "5183756008",
    "5317296008",
    "5373378008",
@@ -591,16 +529,15 @@
    "5493825008",
    "5498299008",
    "5508144008",
-   "5508421008"
+   "5508421008",
+   "5511920008"
   ],
   "Haast": [],
   "Legora": [
    "045b2b5a-1347-4d37-b1cd-7fe77a60154e",
    "08d0be3f-4212-4627-97d0-b190006a5e33",
-   "1b2e302c-2f65-4d7a-8070-46d241f108cd",
    "5454001c-481c-490a-8ba5-63a3a80d3d05",
    "64abd634-cc9e-4917-9fa0-25cc31d13ca7",
-   "8c0b3fea-399e-4cf3-9877-3d6f34bc1dc1",
    "9a66506b-d584-4d7a-a64d-c284a3dc1b64",
    "abc14660-111d-4c03-a86a-a249039dedef",
    "d1ace02b-12d8-4c3e-b0d5-abf90a3906e8",
@@ -610,9 +547,9 @@
   "Nebius": [
    "4911725101",
    "4913573101",
-   "5018716101",
    "5055929101",
-   "5060153101"
+   "5060153101",
+   "5079282101"
   ],
   "Anduril Industries": [
    "4865496007",
@@ -679,12 +616,10 @@
    "5323790007",
    "5323795007",
    "5323914007",
-   "5324068007",
-   "5326463007"
+   "5324068007"
   ],
   "Cognition": [
    "19c8ce3e-e867-43ae-a8ff-2653aac51681",
-   "1befc7f8-e2a5-44f4-ad46-0c0b8e5f1e3b",
    "471a258c-8d3e-4be9-8597-fda98c739eed",
    "4bf50602-b880-40d2-9c8c-18d4372a8b02",
    "77b3f474-7876-458c-aff6-6d9ab29f6bf5",
@@ -740,7 +675,6 @@
   "Tyro Payments": [
    "8541728",
    "8565620",
-   "8654410",
    "8758695",
    "8797329",
    "8822893",
@@ -777,7 +711,6 @@
   "Koala": [
    "8612236",
    "8669583",
-   "8694303",
    "8885771"
   ],
   "DiUS": [],
