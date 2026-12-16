@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-16T00:34:17+00:00",
+ "generatedAt": "2026-12-16T03:55:45+00:00",
  "sydneyDate": "2026-12-16",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 8,
+ "newCount": 2,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 74,
-   "australia": 26
+   "total": 73,
+   "australia": 25
   },
   "Deputy": {
    "status": "ok",
@@ -83,13 +83,13 @@
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 48,
-   "australia": 16
+   "total": 52,
+   "australia": 17
   },
   "Xero": {
    "status": "ok",
-   "total": 91,
-   "australia": 19
+   "total": 90,
+   "australia": 18
   },
   "Airbnb": {
    "status": "ok",
@@ -98,8 +98,8 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 735,
-   "australia": 21
+   "total": 736,
+   "australia": 22
   },
   "DoorDash": {
    "status": "ok",
@@ -108,8 +108,8 @@
   },
   "Block": {
    "status": "ok",
-   "total": 176,
-   "australia": 16
+   "total": 174,
+   "australia": 15
   },
   "Haast": {
    "status": "ok",
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 332,
+   "total": 331,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,17 +132,17 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2610,
+   "total": 2614,
    "australia": 65
   },
   "Cognition": {
    "status": "ok",
-   "total": 159,
+   "total": 175,
    "australia": 8
   },
   "Neara": {
    "status": "ok",
-   "total": 47,
+   "total": 48,
    "australia": 15
   },
   "Quantium": {
@@ -203,60 +203,18 @@
  },
  "newRoles": [
   {
-   "company": "Xero",
-   "id": "98f2414b-92cd-4dd6-812d-6097e89b3c58",
-   "title": "Senior Engineer - ML & AI Systems",
-   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/98f2414b-92cd-4dd6-812d-6097e89b3c58"
-  },
-  {
-   "company": "Xero",
-   "id": "9f3311a1-85b3-4877-a720-f9c6db3af6a1",
-   "title": "Senior Software Engineer - ML & AI (AI Products)",
-   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/9f3311a1-85b3-4877-a720-f9c6db3af6a1"
-  },
-  {
-   "company": "Xero",
-   "id": "bd8165bf-7d39-4879-95df-0ae1b4155f2e",
-   "title": "Senior Engineer - Machine Learning",
-   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/bd8165bf-7d39-4879-95df-0ae1b4155f2e"
+   "company": "CDC Data Centres",
+   "id": "686214E412",
+   "title": "Engineering Design Coordinator",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/686214E412"
   },
   {
    "company": "Stripe",
-   "id": "8466019",
-   "title": "Commercial Counsel",
-   "location": "Singapore , Dublin , Australia , Tokyo",
-   "url": "https://stripe.com/jobs/search?gh_jid=8466019"
-  },
-  {
-   "company": "DoorDash",
-   "id": "8484719",
-   "title": "Account Executive, Enterprise Ad Sales - CPG",
-   "location": "Melbourne, VIC, Sydney, NSW",
-   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8484719"
-  },
-  {
-   "company": "DoorDash",
-   "id": "8485778",
-   "title": "Field Account Executive, SMB",
-   "location": "Sydney, NSW; Perth, Western Australia; Brisbane, QLD",
-   "url": "https://job-boards.greenhouse.io/doordashaustralia/jobs/8485778"
-  },
-  {
-   "company": "Block",
-   "id": "5511920008",
-   "title": "Retail Partner Manager",
-   "location": "Sydney, Australia",
-   "url": "http://block.xyz/careers/jobs/5511920008?gh_jid=5511920008"
-  },
-  {
-   "company": "Nebius",
-   "id": "5079282101",
-   "title": "Site Selection Manager, Australasia",
-   "location": "Sydney, Australia",
-   "url": "https://careers.nebius.com/?gh_jid=5079282101"
+   "id": "8384777",
+   "title": "Technical Account Manager",
+   "location": "Sydney",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384777"
   }
  ],
  "openIds": {
@@ -264,7 +222,6 @@
    "7633479003",
    "7671493003",
    "7796557003",
-   "7807675003",
    "7983006003",
    "7997901003",
    "8004119003",
@@ -434,6 +391,7 @@
    "3530EDC7A5",
    "5C34BF3173",
    "5FF5E535C6",
+   "686214E412",
    "6A788D3403",
    "772216EF26",
    "B42D9810BF",
@@ -456,7 +414,6 @@
    "61a20e41-cd05-4637-951d-34737c8e17eb",
    "989f4292-f94c-48e2-9094-cdeba8c79578",
    "98f2414b-92cd-4dd6-812d-6097e89b3c58",
-   "9eef7111-d180-4e9e-a3df-f5f36f8b61f8",
    "9f3311a1-85b3-4877-a720-f9c6db3af6a1",
    "a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
    "ad759cb7-dde3-40d9-b5e7-fb73c907a668",
@@ -491,6 +448,7 @@
    "8351500",
    "8352148",
    "8355353",
+   "8384777",
    "8431965",
    "8440260",
    "8466019"
@@ -524,7 +482,6 @@
    "5471298008",
    "5481026008",
    "5481774008",
-   "5485447008",
    "5490210008",
    "5493825008",
    "5498299008",
