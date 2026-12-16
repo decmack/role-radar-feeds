@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T03:55:45+00:00",
- "sydneyDate": "2026-12-16",
+ "generatedAt": "2026-12-16T15:30:10+00:00",
+ "sydneyDate": "2026-12-17",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 2,
+ "newCount": 5,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -18,7 +18,7 @@
   },
   "Q-CTRL": {
    "status": "ok",
-   "total": 27,
+   "total": 28,
    "australia": 10
   },
   "Objective Corporation": {
@@ -33,7 +33,7 @@
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
-   "total": 19,
+   "total": 20,
    "australia": 3
   },
   "Harrison.ai": {
@@ -48,13 +48,13 @@
   },
   "PEXA": {
    "status": "ok",
-   "total": 1,
+   "total": 2,
    "australia": 0
   },
   "Firmus": {
    "status": "ok",
-   "total": 74,
-   "australia": 33
+   "total": 71,
+   "australia": 32
   },
   "First Focus": {
    "status": "ok",
@@ -83,22 +83,22 @@
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 52,
-   "australia": 17
+   "total": 57,
+   "australia": 19
   },
   "Xero": {
    "status": "ok",
-   "total": 90,
+   "total": 87,
    "australia": 18
   },
   "Airbnb": {
    "status": "ok",
-   "total": 172,
+   "total": 173,
    "australia": 3
   },
   "Stripe": {
    "status": "ok",
-   "total": 736,
+   "total": 737,
    "australia": 22
   },
   "DoorDash": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 334,
+   "total": 333,
    "australia": 9
   },
   "Nebius": {
    "status": "ok",
-   "total": 331,
+   "total": 326,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,18 +132,18 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2614,
+   "total": 2607,
    "australia": 65
   },
   "Cognition": {
    "status": "ok",
-   "total": 175,
+   "total": 176,
    "australia": 8
   },
   "Neara": {
    "status": "ok",
-   "total": 48,
-   "australia": 15
+   "total": 49,
+   "australia": 16
   },
   "Quantium": {
    "status": "ok",
@@ -172,7 +172,7 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 15,
+   "total": 14,
    "australia": 8
   },
   "Orro Group": {
@@ -204,17 +204,38 @@
  "newRoles": [
   {
    "company": "CDC Data Centres",
-   "id": "686214E412",
-   "title": "Engineering Design Coordinator",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://apply.workable.com/j/686214E412"
+   "id": "03A880437B",
+   "title": "Security Assurance Lead (Government)",
+   "location": "Eastern Creek, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/03A880437B"
   },
   {
-   "company": "Stripe",
-   "id": "8384777",
-   "title": "Technical Account Manager",
-   "location": "Sydney",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384777"
+   "company": "CDC Data Centres",
+   "id": "AB049FD1FF",
+   "title": "Technical Security Design Specialist",
+   "location": "Eastern Creek, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/AB049FD1FF"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5297008007",
+   "title": "Product Support Engineer",
+   "location": "Perth, Western Australia, Australia; Sydney, New South Wales, Australia",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297008007?gh_jid=5297008007"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5328213007",
+   "title": "Senior Product Support Engineer",
+   "location": "Perth, Western Australia, Australia; Sydney, New South Wales, Australia",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328213007?gh_jid=5328213007"
+  },
+  {
+   "company": "Neara",
+   "id": "7000abfd-41d4-4b31-a258-349aaca72707",
+   "title": "Product Designer",
+   "location": "Sydney | Sydney | NSW | Australia",
+   "url": "https://jobs.ashbyhq.com/neara/7000abfd-41d4-4b31-a258-349aaca72707"
   }
  ],
  "openIds": {
@@ -328,7 +349,6 @@
    "5453541008",
    "5460680008",
    "5463220008",
-   "5464412008",
    "5466634008",
    "5495362008",
    "5495364008",
@@ -387,6 +407,7 @@
   ],
   "CDC Data Centres": [
    "01695A4A31",
+   "03A880437B",
    "11628F1A69",
    "3530EDC7A5",
    "5C34BF3173",
@@ -394,6 +415,7 @@
    "686214E412",
    "6A788D3403",
    "772216EF26",
+   "AB049FD1FF",
    "B42D9810BF",
    "B7A4A71774",
    "B9D5078003",
@@ -554,15 +576,14 @@
    "5281261007",
    "5283885007",
    "5285571007",
-   "5286595007",
    "5286928007",
    "5290454007",
    "5292048007",
    "5295926007",
+   "5297008007",
    "5298282007",
    "5298294007",
    "5304310007",
-   "5309824007",
    "5310639007",
    "5312154007",
    "5313901007",
@@ -573,7 +594,8 @@
    "5323790007",
    "5323795007",
    "5323914007",
-   "5324068007"
+   "5324068007",
+   "5328213007"
   ],
   "Cognition": [
    "19c8ce3e-e867-43ae-a8ff-2653aac51681",
@@ -596,6 +618,7 @@
    "42e1da92-26a4-44ff-87c4-d6295de17fb8",
    "5d5bc539-94cc-46dc-b3cb-8336e03e6378",
    "60d79092-d72f-458b-9eff-73ab9b4adc85",
+   "7000abfd-41d4-4b31-a258-349aaca72707",
    "7542aea3-0d9c-4f22-8727-eeb1b720084c",
    "7e8276c4-3d97-439c-8975-59ccf1884a2d",
    "ac079d90-5bbc-4fb1-8b26-8356cc0a2b29",
