@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-16T19:07:26+00:00",
+ "generatedAt": "2026-12-17T11:06:20+00:00",
  "sydneyDate": "2026-12-17",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 0,
+ "newCount": 8,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 73,
-   "australia": 25
+   "total": 70,
+   "australia": 23
   },
   "Deputy": {
    "status": "ok",
@@ -18,13 +18,13 @@
   },
   "Q-CTRL": {
    "status": "ok",
-   "total": 28,
+   "total": 27,
    "australia": 10
   },
   "Objective Corporation": {
    "status": "ok",
    "total": 10,
-   "australia": 9
+   "australia": 8
   },
   "Macquarie Technology Group": {
    "status": "ok",
@@ -43,7 +43,7 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 32,
+   "total": 35,
    "australia": 1
   },
   "PEXA": {
@@ -53,13 +53,13 @@
   },
   "Firmus": {
    "status": "ok",
-   "total": 71,
-   "australia": 32
+   "total": 69,
+   "australia": 31
   },
   "First Focus": {
    "status": "ok",
-   "total": 27,
-   "australia": 2
+   "total": 23,
+   "australia": 1
   },
   "Rokt": {
    "status": "ok",
@@ -68,12 +68,12 @@
   },
   "Immutable": {
    "status": "ok",
-   "total": 3,
-   "australia": 3
+   "total": 0,
+   "australia": 0
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 76,
+   "total": 79,
    "australia": 19
   },
   "Silicon Quantum Computing": {
@@ -83,18 +83,18 @@
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 57,
-   "australia": 19
+   "total": 60,
+   "australia": 20
   },
   "Xero": {
    "status": "ok",
-   "total": 87,
-   "australia": 18
+   "total": 85,
+   "australia": 19
   },
   "Airbnb": {
    "status": "ok",
-   "total": 175,
-   "australia": 3
+   "total": 176,
+   "australia": 2
   },
   "Stripe": {
    "status": "ok",
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 332,
+   "total": 330,
    "australia": 9
   },
   "Nebius": {
    "status": "ok",
-   "total": 326,
+   "total": 327,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,23 +132,23 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2612,
-   "australia": 64
+   "total": 2625,
+   "australia": 63
   },
   "Cognition": {
    "status": "ok",
-   "total": 179,
+   "total": 176,
    "australia": 8
   },
   "Neara": {
    "status": "ok",
-   "total": 49,
-   "australia": 16
+   "total": 50,
+   "australia": 17
   },
   "Quantium": {
    "status": "ok",
-   "total": 27,
-   "australia": 15
+   "total": 21,
+   "australia": 11
   },
   "Lyrebird Health": {
    "status": "ok",
@@ -167,8 +167,8 @@
   },
   "Tyro Payments": {
    "status": "ok",
-   "total": 8,
-   "australia": 7
+   "total": 13,
+   "australia": 11
   },
   "Nuix": {
    "status": "ok",
@@ -187,13 +187,13 @@
   },
   "Koala": {
    "status": "ok",
-   "total": 10,
+   "total": 11,
    "australia": 3
   },
   "DiUS": {
    "status": "ok",
-   "total": 0,
-   "australia": 0
+   "total": 1,
+   "australia": 1
   },
   "Global Switch": {
    "status": "ok",
@@ -201,18 +201,73 @@
    "australia": 0
   }
  },
- "newRoles": [],
+ "newRoles": [
+  {
+   "company": "CDC Data Centres",
+   "id": "521782A7DA",
+   "title": "Service Desk Coordinator (24/7 Shift)",
+   "location": "Eastern Creek, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/521782A7DA"
+  },
+  {
+   "company": "Xero",
+   "id": "f2f032d2-b2c9-4bd4-8e54-97431b5a1cbb",
+   "title": "Lead/Staff Backend Engineer - Xero Accounting App",
+   "location": "AU: Melbourne: (260 Burwood Rd) | AU: Sydney (45 Clarence St) | Melbourne | Victoria | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/f2f032d2-b2c9-4bd4-8e54-97431b5a1cbb"
+  },
+  {
+   "company": "Neara",
+   "id": "a6b5875b-5923-4ea9-837d-13fd2a326020",
+   "title": "Tech Lead Manager (multiple teams)",
+   "location": "Sydney | Sydney | NSW | Australia",
+   "url": "https://jobs.ashbyhq.com/neara/a6b5875b-5923-4ea9-837d-13fd2a326020"
+  },
+  {
+   "company": "Tyro Payments",
+   "id": "8899396",
+   "title": "Partnerships Specialist",
+   "location": "Sydney, Australia, Melbourne",
+   "url": "https://careers.tyro.com/jobs/8899396-partnerships-specialist"
+  },
+  {
+   "company": "Tyro Payments",
+   "id": "8899365",
+   "title": "Senior Software Engineer",
+   "location": "Sydney, Australia",
+   "url": "https://careers.tyro.com/jobs/8899365-senior-software-engineer"
+  },
+  {
+   "company": "Tyro Payments",
+   "id": "8834065",
+   "title": "Customer Support Agent - Strategic Accounts",
+   "location": "Sydney, Australia",
+   "url": "https://careers.tyro.com/jobs/8834065-customer-support-agent-strategic-accounts"
+  },
+  {
+   "company": "Tyro Payments",
+   "id": "8514235",
+   "title": "Internal Audit Manager",
+   "location": "Sydney, Australia",
+   "url": "https://careers.tyro.com/jobs/8514235-internal-audit-manager"
+  },
+  {
+   "company": "DiUS",
+   "id": "8899404",
+   "title": "Sales / Client Engagement Principal - EOI",
+   "location": "Sydney, Australia",
+   "url": "https://dius-1742167156.teamtailor.com/jobs/8899404-sales-client-engagement-principal-eoi"
+  }
+ ],
  "openIds": {
   "AirTrunk": [
    "7633479003",
    "7671493003",
    "7796557003",
    "7983006003",
-   "7997901003",
    "8004119003",
    "8004124003",
    "8014196003",
-   "8028949003",
    "8032434003",
    "8042310003",
    "8064212003",
@@ -251,7 +306,6 @@
    "2bd11560-d0a6-4947-89b2-91bfb7a2e097",
    "9b5d194a-fb03-4f16-a6f5-a7112548ca8b",
    "9f5190e5-1186-4838-bef4-e0c285a0f1a8",
-   "bc3aeea3-4e1c-47aa-a7ce-13443d41add1",
    "c7568f5f-dc2b-412f-bee0-9b8182f2efb8",
    "c7c8f875-5e32-43af-ae5f-d1107c8a3974",
    "ec91cce4-a9b0-4386-9495-4400f1a72a49"
@@ -305,7 +359,6 @@
    "5429673008",
    "5429675008",
    "5433833008",
-   "5435947008",
    "5435949008",
    "5441921008",
    "5446130008",
@@ -323,17 +376,12 @@
    "5499928008"
   ],
   "First Focus": [
-   "0F8EFAE742",
-   "A607FE1FC9"
+   "0F8EFAE742"
   ],
   "Rokt": [
    "78589A4D7B"
   ],
-  "Immutable": [
-   "80353766-d815-497e-bf5f-17594677fcd9",
-   "8fcf6f7a-8cd4-45f8-a799-f731ca476b3a",
-   "a362d992-cf7b-4f85-ac48-8978a3b7cef2"
-  ],
+  "Immutable": [],
   "Eucalyptus": [
    "4709366005",
    "4736508005",
@@ -374,6 +422,7 @@
    "03A880437B",
    "11628F1A69",
    "3530EDC7A5",
+   "521782A7DA",
    "5C34BF3173",
    "5FF5E535C6",
    "686214E412",
@@ -408,11 +457,11 @@
    "d315f9c5-71d5-4b2c-9de4-eec0cbb15947",
    "ef013117-4e51-4d60-81e3-6dd78f9cbede",
    "f1930bea-fb65-4949-a081-2413d4281f17",
+   "f2f032d2-b2c9-4bd4-8e54-97431b5a1cbb",
    "f841d239-18cb-4d8c-9314-f3ffd849cf36"
   ],
   "Airbnb": [
    "7587869",
-   "8377478",
    "8467045"
   ],
   "Stripe": [
@@ -526,7 +575,6 @@
    "5206616007",
    "5206617007",
    "5209970007",
-   "5210043007",
    "5229521007",
    "5241796007",
    "5246828007",
@@ -584,6 +632,7 @@
    "7000abfd-41d4-4b31-a258-349aaca72707",
    "7542aea3-0d9c-4f22-8727-eeb1b720084c",
    "7e8276c4-3d97-439c-8975-59ccf1884a2d",
+   "a6b5875b-5923-4ea9-837d-13fd2a326020",
    "ac079d90-5bbc-4fb1-8b26-8356cc0a2b29",
    "b89c5fc1-3997-4a43-bb4e-99f791622742",
    "e36a2d43-e6fe-442d-b2cc-34a76b76e57d"
@@ -592,15 +641,11 @@
    "4004396201",
    "4006746201",
    "4006772201",
-   "4007084201",
    "4007107201",
-   "4007653201",
    "4007692201",
    "4007897201",
    "4008629201",
    "4009694201",
-   "4009697201",
-   "4010088201",
    "4010092201",
    "4010471201",
    "4010521201"
@@ -616,13 +661,17 @@
   ],
   "Presien": [],
   "Tyro Payments": [
+   "8514235",
    "8541728",
    "8565620",
    "8758695",
    "8797329",
    "8822893",
+   "8834065",
    "8858287",
-   "8869749"
+   "8869749",
+   "8899365",
+   "8899396"
   ],
   "Nuix": [
    "8093595",
@@ -656,7 +705,9 @@
    "8669583",
    "8885771"
   ],
-  "DiUS": [],
+  "DiUS": [
+   "8899404"
+  ],
   "Global Switch": []
  }
 }
