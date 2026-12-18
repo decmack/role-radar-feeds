@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T10:40:21+00:00",
- "sydneyDate": "2026-12-18",
+ "generatedAt": "2026-12-18T15:18:08+00:00",
+ "sydneyDate": "2026-12-19",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 11,
+ "newCount": 1,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 62,
+   "total": 61,
    "australia": 23
   },
   "Deputy": {
@@ -43,8 +43,8 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 34,
-   "australia": 0
+   "total": 35,
+   "australia": 1
   },
   "PEXA": {
    "status": "ok",
@@ -88,17 +88,17 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 100,
+   "total": 101,
    "australia": 20
   },
   "Airbnb": {
    "status": "ok",
-   "total": 180,
+   "total": 182,
    "australia": 2
   },
   "Stripe": {
    "status": "ok",
-   "total": 741,
+   "total": 740,
    "australia": 22
   },
   "DoorDash": {
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 317,
+   "total": 318,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,8 +132,8 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2639,
-   "australia": 65
+   "total": 2631,
+   "australia": 59
   },
   "Cognition": {
    "status": "ok",
@@ -203,81 +203,11 @@
  },
  "newRoles": [
   {
-   "company": "Macquarie Technology Group",
-   "id": "6bfd3d2b-e4fd-4d9c-92e8-d1401118257d",
-   "title": "Head of Procurement",
-   "location": "2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/6bfd3d2b-e4fd-4d9c-92e8-d1401118257d"
-  },
-  {
-   "company": "Macquarie Technology Group",
-   "id": "b031c9ff-587f-4f6a-8473-7f7abf770eb1",
-   "title": "Solutions Architect",
-   "location": "2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/b031c9ff-587f-4f6a-8473-7f7abf770eb1"
-  },
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4010708201",
-   "title": "People and Workplace Coordinator",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010708201"
-  },
-  {
-   "company": "Xero",
-   "id": "2f5c1cd2-65c6-468e-b4ea-4828d056383d",
-   "title": "Social Content & Community Manager",
-   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/2f5c1cd2-65c6-468e-b4ea-4828d056383d"
-  },
-  {
-   "company": "Xero",
-   "id": "a6f9e924-ea37-4676-95a9-2164642ffbcd",
-   "title": "Head of Integrated Marketing",
-   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/a6f9e924-ea37-4676-95a9-2164642ffbcd"
-  },
-  {
-   "company": "Xero",
-   "id": "8c805d5e-e48f-424c-9b4e-85be7069c843",
-   "title": "Head of Brand & Partnerships ",
-   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/8c805d5e-e48f-424c-9b4e-85be7069c843"
-  },
-  {
-   "company": "Xero",
-   "id": "1666e91a-5471-4d58-bbe8-07d56512fe18",
-   "title": "General Manager, Treasury",
-   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/xero/1666e91a-5471-4d58-bbe8-07d56512fe18"
-  },
-  {
-   "company": "Airbnb",
-   "id": "8496460",
-   "title": "Account Executive, Hotels",
-   "location": "Sydney, Australia",
-   "url": "https://careers.airbnb.com/positions/8496460?gh_jid=8496460"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5327739007",
-   "title": "Associate People Business Partner",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327739007?gh_jid=5327739007"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5330587007",
-   "title": "Financial Accountant",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330587007?gh_jid=5330587007"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5330842007",
-   "title": "Global Trade Operations Regional Manager, APAC",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330842007?gh_jid=5330842007"
+   "company": "SiteMinder",
+   "id": "910128bc-7b4c-444c-8a8e-669e68a6b267",
+   "title": "Director of FP&A",
+   "location": "Sydney | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/SiteMinder/910128bc-7b4c-444c-8a8e-669e68a6b267"
   }
  ],
  "openIds": {
@@ -359,7 +289,9 @@
    "aa6353e6-0db4-4d0d-a090-d3ef32927436"
   ],
   "Harrison.ai": [],
-  "SiteMinder": [],
+  "SiteMinder": [
+   "910128bc-7b4c-444c-8a8e-669e68a6b267"
+  ],
   "PEXA": [],
   "Firmus": [
    "5202644008",
@@ -576,15 +508,9 @@
    "5032254007",
    "5053420007",
    "5053421007",
-   "5055818007",
-   "5056468007",
    "5059054007",
    "5064818007",
-   "5067380007",
    "5079841007",
-   "5084913007",
-   "5090414007",
-   "5090415007",
    "5161842007",
    "5172478007",
    "5176763007",
