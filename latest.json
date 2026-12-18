@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-17T15:21:28+00:00",
+ "generatedAt": "2026-12-18T10:40:21+00:00",
  "sydneyDate": "2026-12-18",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 0,
+ "newCount": 11,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 70,
+   "total": 62,
    "australia": 23
   },
   "Deputy": {
@@ -28,8 +28,8 @@
   },
   "Macquarie Technology Group": {
    "status": "ok",
-   "total": 19,
-   "australia": 18
+   "total": 21,
+   "australia": 20
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
@@ -38,13 +38,13 @@
   },
   "Harrison.ai": {
    "status": "ok",
-   "total": 8,
-   "australia": 1
+   "total": 5,
+   "australia": 0
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 35,
-   "australia": 1
+   "total": 34,
+   "australia": 0
   },
   "PEXA": {
    "status": "ok",
@@ -53,7 +53,7 @@
   },
   "Firmus": {
    "status": "ok",
-   "total": 69,
+   "total": 67,
    "australia": 31
   },
   "First Focus": {
@@ -73,13 +73,13 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 78,
+   "total": 76,
    "australia": 19
   },
   "Silicon Quantum Computing": {
    "status": "ok",
-   "total": 12,
-   "australia": 12
+   "total": 13,
+   "australia": 13
   },
   "CDC Data Centres": {
    "status": "ok",
@@ -88,17 +88,17 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 86,
-   "australia": 19
+   "total": 100,
+   "australia": 20
   },
   "Airbnb": {
    "status": "ok",
-   "total": 177,
+   "total": 180,
    "australia": 2
   },
   "Stripe": {
    "status": "ok",
-   "total": 737,
+   "total": 741,
    "australia": 22
   },
   "DoorDash": {
@@ -108,8 +108,8 @@
   },
   "Block": {
    "status": "ok",
-   "total": 174,
-   "australia": 15
+   "total": 171,
+   "australia": 13
   },
   "Haast": {
    "status": "ok",
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 326,
+   "total": 319,
    "australia": 9
   },
   "Nebius": {
    "status": "ok",
-   "total": 323,
+   "total": 317,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2624,
-   "australia": 63
+   "total": 2639,
+   "australia": 65
   },
   "Cognition": {
    "status": "ok",
-   "total": 176,
+   "total": 182,
    "australia": 8
   },
   "Neara": {
@@ -152,13 +152,13 @@
   },
   "Lyrebird Health": {
    "status": "ok",
-   "total": 6,
+   "total": 8,
    "australia": 0
   },
   "NEXTDC": {
    "status": "ok",
    "total": 12,
-   "australia": 6
+   "australia": 5
   },
   "Presien": {
    "status": "ok",
@@ -197,11 +197,89 @@
   },
   "Global Switch": {
    "status": "ok",
-   "total": 15,
+   "total": 16,
    "australia": 0
   }
  },
- "newRoles": [],
+ "newRoles": [
+  {
+   "company": "Macquarie Technology Group",
+   "id": "6bfd3d2b-e4fd-4d9c-92e8-d1401118257d",
+   "title": "Head of Procurement",
+   "location": "2 Market Street, Sydney NSW 2000",
+   "url": "https://jobs.lever.co/macquarietechnologygroup/6bfd3d2b-e4fd-4d9c-92e8-d1401118257d"
+  },
+  {
+   "company": "Macquarie Technology Group",
+   "id": "b031c9ff-587f-4f6a-8473-7f7abf770eb1",
+   "title": "Solutions Architect",
+   "location": "2 Market Street, Sydney NSW 2000",
+   "url": "https://jobs.lever.co/macquarietechnologygroup/b031c9ff-587f-4f6a-8473-7f7abf770eb1"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4010708201",
+   "title": "People and Workplace Coordinator",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4010708201"
+  },
+  {
+   "company": "Xero",
+   "id": "2f5c1cd2-65c6-468e-b4ea-4828d056383d",
+   "title": "Social Content & Community Manager",
+   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/2f5c1cd2-65c6-468e-b4ea-4828d056383d"
+  },
+  {
+   "company": "Xero",
+   "id": "a6f9e924-ea37-4676-95a9-2164642ffbcd",
+   "title": "Head of Integrated Marketing",
+   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/a6f9e924-ea37-4676-95a9-2164642ffbcd"
+  },
+  {
+   "company": "Xero",
+   "id": "8c805d5e-e48f-424c-9b4e-85be7069c843",
+   "title": "Head of Brand & Partnerships ",
+   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/8c805d5e-e48f-424c-9b4e-85be7069c843"
+  },
+  {
+   "company": "Xero",
+   "id": "1666e91a-5471-4d58-bbe8-07d56512fe18",
+   "title": "General Manager, Treasury",
+   "location": "AU: Sydney (45 Clarence St) | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/xero/1666e91a-5471-4d58-bbe8-07d56512fe18"
+  },
+  {
+   "company": "Airbnb",
+   "id": "8496460",
+   "title": "Account Executive, Hotels",
+   "location": "Sydney, Australia",
+   "url": "https://careers.airbnb.com/positions/8496460?gh_jid=8496460"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5327739007",
+   "title": "Associate People Business Partner",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327739007?gh_jid=5327739007"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5330587007",
+   "title": "Financial Accountant",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330587007?gh_jid=5330587007"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5330842007",
+   "title": "Global Trade Operations Regional Manager, APAC",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330842007?gh_jid=5330842007"
+  }
+ ],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -260,10 +338,12 @@
    "438402ef-83e3-4759-a131-ab19a053d4d9",
    "4acef10d-d48d-4d46-babc-eaa3d3963bed",
    "617d0606-8710-4bab-bee6-60a81ce06969",
+   "6bfd3d2b-e4fd-4d9c-92e8-d1401118257d",
    "72bf66fd-a1d9-4e30-8b19-50368357ee9f",
    "75562216-ed57-4cad-9a12-e3ea7f8a5d6d",
    "951ad3c3-dc1c-421c-9eaf-4a2f9e3f7a6b",
    "9b61b73e-7fcf-4ac9-a221-a3b6aa3b93f2",
+   "b031c9ff-587f-4f6a-8473-7f7abf770eb1",
    "b5c7c81f-c961-4605-9c2b-01c6fa908b07",
    "c392e7c6-c5a6-4492-aede-e3df10698a2a",
    "c7f0a69e-a7a7-43d5-9c00-88f1d24b6963",
@@ -278,12 +358,8 @@
    "107abce5-d3a7-4f98-b5e6-4332edae3803",
    "aa6353e6-0db4-4d0d-a090-d3ef32927436"
   ],
-  "Harrison.ai": [
-   "f8a1eddc-ca1a-4ad6-b85f-ca9ee50a7605"
-  ],
-  "SiteMinder": [
-   "0d233b80-0970-49a5-adf0-dd43c9d5ab19"
-  ],
+  "Harrison.ai": [],
+  "SiteMinder": [],
   "PEXA": [],
   "Firmus": [
    "5202644008",
@@ -358,7 +434,8 @@
    "4010260201",
    "4010305201",
    "4010306201",
-   "4010310201"
+   "4010310201",
+   "4010708201"
   ],
   "CDC Data Centres": [
    "01695A4A31",
@@ -384,28 +461,29 @@
   ],
   "Xero": [
    "0e96cb10-cb0e-4f98-9049-e52f2ea2c7d7",
+   "1666e91a-5471-4d58-bbe8-07d56512fe18",
    "1c34abf5-c65b-42d3-af8b-b3f13908f714",
-   "1c62a5d8-3fa7-4ff7-a3b6-366198904eed",
    "21751d35-7851-4c2d-a2ab-1ac68cfcdcec",
    "2ed8d301-092a-4717-92c1-39568e06e7c6",
+   "2f5c1cd2-65c6-468e-b4ea-4828d056383d",
    "4208d853-f717-4cae-bbc1-126275760ecf",
    "61a20e41-cd05-4637-951d-34737c8e17eb",
+   "8c805d5e-e48f-424c-9b4e-85be7069c843",
    "989f4292-f94c-48e2-9094-cdeba8c79578",
    "98f2414b-92cd-4dd6-812d-6097e89b3c58",
    "9f3311a1-85b3-4877-a720-f9c6db3af6a1",
    "a645b77e-8d7a-4af5-b9f4-5f99c0e75594",
+   "a6f9e924-ea37-4676-95a9-2164642ffbcd",
    "ad759cb7-dde3-40d9-b5e7-fb73c907a668",
    "b5d8ca65-c368-4dae-9e48-307b426e6147",
    "bd8165bf-7d39-4879-95df-0ae1b4155f2e",
    "d315f9c5-71d5-4b2c-9de4-eec0cbb15947",
-   "ef013117-4e51-4d60-81e3-6dd78f9cbede",
-   "f1930bea-fb65-4949-a081-2413d4281f17",
    "f2f032d2-b2c9-4bd4-8e54-97431b5a1cbb",
    "f841d239-18cb-4d8c-9314-f3ffd849cf36"
   ],
   "Airbnb": [
-   "7587869",
-   "8467045"
+   "8467045",
+   "8496460"
   ],
   "Stripe": [
    "7975725",
@@ -459,10 +537,8 @@
    "5467707008",
    "5471298008",
    "5481026008",
-   "5481774008",
    "5490210008",
    "5493825008",
-   "5498299008",
    "5508144008",
    "5508421008",
    "5511920008"
@@ -524,7 +600,6 @@
    "5254411007",
    "5263876007",
    "5267096007",
-   "5268176007",
    "5274685007",
    "5275941007",
    "5281238007",
@@ -549,7 +624,10 @@
    "5323795007",
    "5323914007",
    "5324068007",
-   "5328213007"
+   "5327739007",
+   "5328213007",
+   "5330587007",
+   "5330842007"
   ],
   "Cognition": [
    "19c8ce3e-e867-43ae-a8ff-2653aac51681",
@@ -598,7 +676,6 @@
    "744000157981221",
    "744000160124819",
    "744000160125310",
-   "744000160543109",
    "744000164959439",
    "744000165175709"
   ],
