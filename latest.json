@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T10:11:57+00:00",
- "sydneyDate": "2026-12-19",
+ "generatedAt": "2026-12-19T14:36:55+00:00",
+ "sydneyDate": "2026-12-20",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 2,
+ "newCount": 0,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -201,22 +201,7 @@
    "australia": 0
   }
  },
- "newRoles": [
-  {
-   "company": "Anduril Industries",
-   "id": "5331743007",
-   "title": "Director of Talent Acquisition, Production Site Operations",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331743007?gh_jid=5331743007"
-  },
-  {
-   "company": "Anduril Industries",
-   "id": "5329563007",
-   "title": "Senior Field Manufacturing Engineer, Missiles",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329563007?gh_jid=5329563007"
-  }
- ],
+ "newRoles": [],
  "openIds": {
   "AirTrunk": [
    "7633479003",
