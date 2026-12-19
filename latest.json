@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T15:18:08+00:00",
+ "generatedAt": "2026-12-19T10:11:57+00:00",
  "sydneyDate": "2026-12-19",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 1,
+ "newCount": 2,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -63,7 +63,7 @@
   },
   "Rokt": {
    "status": "ok",
-   "total": 11,
+   "total": 10,
    "australia": 1
   },
   "Immutable": {
@@ -88,17 +88,17 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 101,
+   "total": 108,
    "australia": 20
   },
   "Airbnb": {
    "status": "ok",
-   "total": 182,
+   "total": 189,
    "australia": 2
   },
   "Stripe": {
    "status": "ok",
-   "total": 740,
+   "total": 741,
    "australia": 22
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 171,
+   "total": 178,
    "australia": 13
   },
   "Haast": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 319,
+   "total": 320,
    "australia": 9
   },
   "Nebius": {
    "status": "ok",
-   "total": 318,
+   "total": 319,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,22 +132,22 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2631,
+   "total": 2643,
    "australia": 59
   },
   "Cognition": {
    "status": "ok",
-   "total": 182,
+   "total": 181,
    "australia": 8
   },
   "Neara": {
    "status": "ok",
-   "total": 50,
+   "total": 49,
    "australia": 17
   },
   "Quantium": {
    "status": "ok",
-   "total": 21,
+   "total": 22,
    "australia": 11
   },
   "Lyrebird Health": {
@@ -172,7 +172,7 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 16,
+   "total": 15,
    "australia": 8
   },
   "Orro Group": {
@@ -203,11 +203,18 @@
  },
  "newRoles": [
   {
-   "company": "SiteMinder",
-   "id": "910128bc-7b4c-444c-8a8e-669e68a6b267",
-   "title": "Director of FP&A",
-   "location": "Sydney | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/SiteMinder/910128bc-7b4c-444c-8a8e-669e68a6b267"
+   "company": "Anduril Industries",
+   "id": "5331743007",
+   "title": "Director of Talent Acquisition, Production Site Operations",
+   "location": "Remote",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331743007?gh_jid=5331743007"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5329563007",
+   "title": "Senior Field Manufacturing Engineer, Missiles",
+   "location": "Remote",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329563007?gh_jid=5329563007"
   }
  ],
  "openIds": {
@@ -538,12 +545,10 @@
    "5295926007",
    "5297008007",
    "5298282007",
-   "5298294007",
    "5304310007",
    "5310639007",
    "5313901007",
    "5315097007",
-   "5315217007",
    "5315252007",
    "5316181007",
    "5323790007",
@@ -552,8 +557,10 @@
    "5324068007",
    "5327739007",
    "5328213007",
+   "5329563007",
    "5330587007",
-   "5330842007"
+   "5330842007",
+   "5331743007"
   ],
   "Cognition": [
    "19c8ce3e-e867-43ae-a8ff-2653aac51681",
