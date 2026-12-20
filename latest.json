@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T10:16:21+00:00",
- "sydneyDate": "2026-12-20",
+ "generatedAt": "2026-12-20T14:48:12+00:00",
+ "sydneyDate": "2026-12-21",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
@@ -93,7 +93,7 @@
   },
   "Airbnb": {
    "status": "ok",
-   "total": 189,
+   "total": 190,
    "australia": 2
   },
   "Stripe": {
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 319,
+   "total": 318,
    "australia": 5
   },
   "Cursor (Anysphere)": {
