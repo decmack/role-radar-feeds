@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-21T18:11:30+00:00",
+ "generatedAt": "2026-12-22T11:50:51+00:00",
  "sydneyDate": "2026-12-22",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 0,
+ "newCount": 13,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 63,
-   "australia": 27
+   "total": 66,
+   "australia": 29
   },
   "Deputy": {
    "status": "ok",
@@ -18,7 +18,7 @@
   },
   "Q-CTRL": {
    "status": "ok",
-   "total": 28,
+   "total": 27,
    "australia": 11
   },
   "Objective Corporation": {
@@ -28,13 +28,13 @@
   },
   "Macquarie Technology Group": {
    "status": "ok",
-   "total": 21,
-   "australia": 20
+   "total": 22,
+   "australia": 21
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
-   "total": 13,
-   "australia": 2
+   "total": 16,
+   "australia": 5
   },
   "Harrison.ai": {
    "status": "ok",
@@ -53,12 +53,12 @@
   },
   "Firmus": {
    "status": "ok",
-   "total": 64,
+   "total": 62,
    "australia": 31
   },
   "First Focus": {
    "status": "ok",
-   "total": 23,
+   "total": 19,
    "australia": 1
   },
   "Rokt": {
@@ -73,13 +73,13 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 77,
+   "total": 76,
    "australia": 19
   },
   "Silicon Quantum Computing": {
    "status": "ok",
-   "total": 10,
-   "australia": 10
+   "total": 14,
+   "australia": 14
   },
   "CDC Data Centres": {
    "status": "ok",
@@ -88,18 +88,18 @@
   },
   "Xero": {
    "status": "ok",
-   "total": 115,
+   "total": 116,
    "australia": 20
   },
   "Airbnb": {
    "status": "ok",
-   "total": 192,
+   "total": 194,
    "australia": 2
   },
   "Stripe": {
    "status": "ok",
    "total": 732,
-   "australia": 22
+   "australia": 19
   },
   "DoorDash": {
    "status": "ok",
@@ -108,8 +108,8 @@
   },
   "Block": {
    "status": "ok",
-   "total": 179,
-   "australia": 13
+   "total": 174,
+   "australia": 12
   },
   "Haast": {
    "status": "ok",
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 320,
-   "australia": 9
+   "total": 314,
+   "australia": 5
   },
   "Nebius": {
    "status": "ok",
-   "total": 319,
+   "total": 318,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,12 +132,12 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2641,
+   "total": 2647,
    "australia": 58
   },
   "Cognition": {
    "status": "ok",
-   "total": 180,
+   "total": 181,
    "australia": 8
   },
   "Neara": {
@@ -172,13 +172,13 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 15,
+   "total": 14,
    "australia": 8
   },
   "Orro Group": {
    "status": "ok",
-   "total": 12,
-   "australia": 4
+   "total": 11,
+   "australia": 3
   },
   "Pet Circle": {
    "status": "ok",
@@ -187,8 +187,8 @@
   },
   "Koala": {
    "status": "ok",
-   "total": 11,
-   "australia": 3
+   "total": 10,
+   "australia": 2
   },
   "DiUS": {
    "status": "ok",
@@ -201,7 +201,99 @@
    "australia": 0
   }
  },
- "newRoles": [],
+ "newRoles": [
+  {
+   "company": "AirTrunk",
+   "id": "8241446003",
+   "title": "Copy of Global Travel Experience Manager",
+   "location": "AirTrunk HQ - North Sydney; Melbourne, Victoria, Australia",
+   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8241446003"
+  },
+  {
+   "company": "AirTrunk",
+   "id": "8197364003",
+   "title": "Maintenance Coordinator",
+   "location": "Western Sydney",
+   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8197364003"
+  },
+  {
+   "company": "AirTrunk",
+   "id": "8237517003",
+   "title": "Program Manager - Capital Works ",
+   "location": "North Shore, Sydney; Western Sydney",
+   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8237517003"
+  },
+  {
+   "company": "Macquarie Technology Group",
+   "id": "53951192-668f-47a2-b476-f40bafcffcaf",
+   "title": "Graduate AI Engineer",
+   "location": "2 Market Street, Sydney NSW 2000",
+   "url": "https://jobs.lever.co/macquarietechnologygroup/53951192-668f-47a2-b476-f40bafcffcaf"
+  },
+  {
+   "company": "SafetyCulture (Mitti)",
+   "id": "5105e619-1279-46f0-ae6c-0a42a883e284",
+   "title": "Industry Chief Mining",
+   "location": "Sydney | Remote: AU | Sydney | NSW | Australia",
+   "url": "https://jobs.ashbyhq.com/mitti/5105e619-1279-46f0-ae6c-0a42a883e284"
+  },
+  {
+   "company": "SafetyCulture (Mitti)",
+   "id": "b1bb11c7-23f0-41b7-9cc8-5180ea6b2d76",
+   "title": "Industry Chief Facility Management",
+   "location": "Sydney | Remote: AU | Sydney | NSW | Australia",
+   "url": "https://jobs.ashbyhq.com/mitti/b1bb11c7-23f0-41b7-9cc8-5180ea6b2d76"
+  },
+  {
+   "company": "SafetyCulture (Mitti)",
+   "id": "28491709-4b8d-4c2c-9ccd-9d8b3d411479",
+   "title": "Industry Chief QSR",
+   "location": "Sydney | Remote: AU | Sydney | NSW | Australia",
+   "url": "https://jobs.ashbyhq.com/mitti/28491709-4b8d-4c2c-9ccd-9d8b3d411479"
+  },
+  {
+   "company": "Firmus",
+   "id": "5437215008",
+   "title": "Network Engineer, AI Cluster Commissioning",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://job-boards.greenhouse.io/firmus/jobs/5437215008"
+  },
+  {
+   "company": "Eucalyptus",
+   "id": "4740301005",
+   "title": "CRM Manager (Fixed-Term, 6 months)",
+   "location": "AU - HQ - NSW",
+   "url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4740301005"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4005048201",
+   "title": "Senior Device Processing Engineer",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005048201"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4005907201",
+   "title": "Senior Platform Engineer, Monitoring & Telemetry",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005907201"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4005906201",
+   "title": "Software Engineer, Compiler Services",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005906201"
+  },
+  {
+   "company": "Silicon Quantum Computing",
+   "id": "4005904201",
+   "title": "Software Engineer, Control & Error Correction",
+   "location": "Sydney",
+   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005904201"
+  }
+ ],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -216,7 +308,7 @@
    "8064212003",
    "8168553003",
    "8196354003",
-   "8197359003",
+   "8197364003",
    "8197366003",
    "8198727003",
    "8198731003",
@@ -228,9 +320,11 @@
    "8217451003",
    "8222891003",
    "8223090003",
+   "8237517003",
    "8237519003",
    "8238362003",
-   "8238371003"
+   "8238371003",
+   "8241446003"
   ],
   "Deputy": [
    "0f2b6750-28ab-4cca-b716-eb2a1532fbe2"
@@ -263,6 +357,7 @@
    "35faf7ae-ff5e-4133-9fb2-e79e03b6ecaf",
    "438402ef-83e3-4759-a131-ab19a053d4d9",
    "4acef10d-d48d-4d46-babc-eaa3d3963bed",
+   "53951192-668f-47a2-b476-f40bafcffcaf",
    "617d0606-8710-4bab-bee6-60a81ce06969",
    "6bfd3d2b-e4fd-4d9c-92e8-d1401118257d",
    "72bf66fd-a1d9-4e30-8b19-50368357ee9f",
@@ -281,7 +376,10 @@
   ],
   "SafetyCulture (Mitti)": [
    "107abce5-d3a7-4f98-b5e6-4332edae3803",
-   "aa6353e6-0db4-4d0d-a090-d3ef32927436"
+   "28491709-4b8d-4c2c-9ccd-9d8b3d411479",
+   "5105e619-1279-46f0-ae6c-0a42a883e284",
+   "aa6353e6-0db4-4d0d-a090-d3ef32927436",
+   "b1bb11c7-23f0-41b7-9cc8-5180ea6b2d76"
   ],
   "Harrison.ai": [],
   "SiteMinder": [],
@@ -303,7 +401,7 @@
    "5429673008",
    "5429675008",
    "5433833008",
-   "5435949008",
+   "5437215008",
    "5441921008",
    "5446130008",
    "5449673008",
@@ -334,11 +432,11 @@
    "4738291005",
    "4738292005",
    "4740297005",
+   "4740301005",
    "4743977005",
    "4748771005",
    "4749344005",
    "4751729005",
-   "4751733005",
    "4751734005",
    "4751736005",
    "4753857005",
@@ -348,8 +446,12 @@
    "4760304005"
   ],
   "Silicon Quantum Computing": [
+   "4005048201",
    "4005060201",
    "4005861201",
+   "4005904201",
+   "4005906201",
+   "4005907201",
    "4007744201",
    "4010249201",
    "4010260201",
@@ -410,7 +512,6 @@
   "Stripe": [
    "7975725",
    "8080454",
-   "8106775",
    "8174148",
    "8175647",
    "8179347",
@@ -418,11 +519,9 @@
    "8238733",
    "8325009",
    "8330791",
-   "8330795",
    "8330801",
    "8330808",
    "8336023",
-   "8351500",
    "8352148",
    "8355353",
    "8384777",
@@ -453,7 +552,6 @@
   "Block": [
    "5183756008",
    "5317296008",
-   "5373378008",
    "5423707008",
    "5431559008",
    "5467707008",
@@ -469,12 +567,8 @@
   "Legora": [
    "045b2b5a-1347-4d37-b1cd-7fe77a60154e",
    "08d0be3f-4212-4627-97d0-b190006a5e33",
-   "5454001c-481c-490a-8ba5-63a3a80d3d05",
-   "64abd634-cc9e-4917-9fa0-25cc31d13ca7",
-   "9a66506b-d584-4d7a-a64d-c284a3dc1b64",
    "abc14660-111d-4c03-a86a-a249039dedef",
    "d1ace02b-12d8-4c3e-b0d5-abf90a3906e8",
-   "df085356-554f-4d5b-97c0-50db79c83a00",
    "ee5271ac-8205-4f44-983a-f8a4f2385d37"
   ],
   "Nebius": [
@@ -619,7 +713,6 @@
    "8886402"
   ],
   "Orro Group": [
-   "8686294",
    "8701348",
    "8797152",
    "8858043"
@@ -637,7 +730,6 @@
   ],
   "Koala": [
    "8612236",
-   "8669583",
    "8885771"
   ],
   "DiUS": [
