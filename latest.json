@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-22T11:50:51+00:00",
- "sydneyDate": "2026-12-22",
+ "generatedAt": "2026-12-22T16:08:16+00:00",
+ "sydneyDate": "2026-12-23",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 13,
+ "newCount": 3,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 66,
+   "total": 67,
    "australia": 29
   },
   "Deputy": {
@@ -43,7 +43,7 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 35,
+   "total": 36,
    "australia": 0
   },
   "PEXA": {
@@ -63,8 +63,8 @@
   },
   "Rokt": {
    "status": "ok",
-   "total": 9,
-   "australia": 1
+   "total": 11,
+   "australia": 3
   },
   "Immutable": {
    "status": "ok",
@@ -73,7 +73,7 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 76,
+   "total": 77,
    "australia": 19
   },
   "Silicon Quantum Computing": {
@@ -93,7 +93,7 @@
   },
   "Airbnb": {
    "status": "ok",
-   "total": 194,
+   "total": 193,
    "australia": 2
   },
   "Stripe": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 174,
+   "total": 173,
    "australia": 12
   },
   "Haast": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 314,
-   "australia": 5
+   "total": 315,
+   "australia": 6
   },
   "Nebius": {
    "status": "ok",
-   "total": 318,
+   "total": 313,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -203,95 +203,25 @@
  },
  "newRoles": [
   {
-   "company": "AirTrunk",
-   "id": "8241446003",
-   "title": "Copy of Global Travel Experience Manager",
-   "location": "AirTrunk HQ - North Sydney; Melbourne, Victoria, Australia",
-   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8241446003"
-  },
-  {
-   "company": "AirTrunk",
-   "id": "8197364003",
-   "title": "Maintenance Coordinator",
-   "location": "Western Sydney",
-   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8197364003"
-  },
-  {
-   "company": "AirTrunk",
-   "id": "8237517003",
-   "title": "Program Manager - Capital Works ",
-   "location": "North Shore, Sydney; Western Sydney",
-   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8237517003"
-  },
-  {
-   "company": "Macquarie Technology Group",
-   "id": "53951192-668f-47a2-b476-f40bafcffcaf",
-   "title": "Graduate AI Engineer",
-   "location": "2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/53951192-668f-47a2-b476-f40bafcffcaf"
-  },
-  {
-   "company": "SafetyCulture (Mitti)",
-   "id": "5105e619-1279-46f0-ae6c-0a42a883e284",
-   "title": "Industry Chief Mining",
-   "location": "Sydney | Remote: AU | Sydney | NSW | Australia",
-   "url": "https://jobs.ashbyhq.com/mitti/5105e619-1279-46f0-ae6c-0a42a883e284"
-  },
-  {
-   "company": "SafetyCulture (Mitti)",
-   "id": "b1bb11c7-23f0-41b7-9cc8-5180ea6b2d76",
-   "title": "Industry Chief Facility Management",
-   "location": "Sydney | Remote: AU | Sydney | NSW | Australia",
-   "url": "https://jobs.ashbyhq.com/mitti/b1bb11c7-23f0-41b7-9cc8-5180ea6b2d76"
-  },
-  {
-   "company": "SafetyCulture (Mitti)",
-   "id": "28491709-4b8d-4c2c-9ccd-9d8b3d411479",
-   "title": "Industry Chief QSR",
-   "location": "Sydney | Remote: AU | Sydney | NSW | Australia",
-   "url": "https://jobs.ashbyhq.com/mitti/28491709-4b8d-4c2c-9ccd-9d8b3d411479"
-  },
-  {
-   "company": "Firmus",
-   "id": "5437215008",
-   "title": "Network Engineer, AI Cluster Commissioning",
+   "company": "Rokt",
+   "id": "3B82281A97",
+   "title": "Business Development Manager, Rokt Ads - ANZ",
    "location": "Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/firmus/jobs/5437215008"
+   "url": "https://apply.workable.com/j/3B82281A97"
   },
   {
-   "company": "Eucalyptus",
-   "id": "4740301005",
-   "title": "CRM Manager (Fixed-Term, 6 months)",
-   "location": "AU - HQ - NSW",
-   "url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4740301005"
+   "company": "Rokt",
+   "id": "6CAB389639",
+   "title": "Customer Success Manager - Rokt Ads - ANZ",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/6CAB389639"
   },
   {
-   "company": "Silicon Quantum Computing",
-   "id": "4005048201",
-   "title": "Senior Device Processing Engineer",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005048201"
-  },
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4005907201",
-   "title": "Senior Platform Engineer, Monitoring & Telemetry",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005907201"
-  },
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4005906201",
-   "title": "Software Engineer, Compiler Services",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005906201"
-  },
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4005904201",
-   "title": "Software Engineer, Control & Error Correction",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005904201"
+   "company": "Legora",
+   "id": "5f456160-f251-45aa-b930-debee01ede40",
+   "title": "Legal Counsel - Commercial",
+   "location": "Sydney | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/legora/5f456160-f251-45aa-b930-debee01ede40"
   }
  ],
  "openIds": {
@@ -421,6 +351,8 @@
    "0F8EFAE742"
   ],
   "Rokt": [
+   "3B82281A97",
+   "6CAB389639",
    "78589A4D7B"
   ],
   "Immutable": [],
@@ -567,6 +499,7 @@
   "Legora": [
    "045b2b5a-1347-4d37-b1cd-7fe77a60154e",
    "08d0be3f-4212-4627-97d0-b190006a5e33",
+   "5f456160-f251-45aa-b930-debee01ede40",
    "abc14660-111d-4c03-a86a-a249039dedef",
    "d1ace02b-12d8-4c3e-b0d5-abf90a3906e8",
    "ee5271ac-8205-4f44-983a-f8a4f2385d37"
