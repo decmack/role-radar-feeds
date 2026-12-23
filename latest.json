@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-22T16:08:16+00:00",
+ "generatedAt": "2026-12-23T11:40:27+00:00",
  "sydneyDate": "2026-12-23",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 3,
+ "newCount": 7,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 67,
-   "australia": 29
+   "total": 70,
+   "australia": 31
   },
   "Deputy": {
    "status": "ok",
@@ -18,22 +18,22 @@
   },
   "Q-CTRL": {
    "status": "ok",
-   "total": 27,
-   "australia": 11
+   "total": 26,
+   "australia": 10
   },
   "Objective Corporation": {
    "status": "ok",
-   "total": 9,
+   "total": 10,
    "australia": 7
   },
   "Macquarie Technology Group": {
    "status": "ok",
-   "total": 22,
-   "australia": 21
+   "total": 23,
+   "australia": 22
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
-   "total": 16,
+   "total": 14,
    "australia": 5
   },
   "Harrison.ai": {
@@ -48,7 +48,7 @@
   },
   "PEXA": {
    "status": "ok",
-   "total": 2,
+   "total": 1,
    "australia": 0
   },
   "Firmus": {
@@ -73,8 +73,8 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 77,
-   "australia": 19
+   "total": 75,
+   "australia": 18
   },
   "Silicon Quantum Computing": {
    "status": "ok",
@@ -93,13 +93,13 @@
   },
   "Airbnb": {
    "status": "ok",
-   "total": 193,
+   "total": 198,
    "australia": 2
   },
   "Stripe": {
    "status": "ok",
-   "total": 732,
-   "australia": 19
+   "total": 727,
+   "australia": 18
   },
   "DoorDash": {
    "status": "ok",
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 173,
+   "total": 176,
    "australia": 12
   },
   "Haast": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 315,
+   "total": 316,
    "australia": 6
   },
   "Nebius": {
    "status": "ok",
-   "total": 313,
+   "total": 309,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,33 +132,33 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2647,
-   "australia": 58
+   "total": 2651,
+   "australia": 59
   },
   "Cognition": {
    "status": "ok",
-   "total": 181,
-   "australia": 8
+   "total": 188,
+   "australia": 9
   },
   "Neara": {
    "status": "ok",
-   "total": 49,
-   "australia": 17
+   "total": 47,
+   "australia": 16
   },
   "Quantium": {
    "status": "ok",
-   "total": 22,
+   "total": 25,
    "australia": 11
   },
   "Lyrebird Health": {
    "status": "ok",
-   "total": 8,
+   "total": 9,
    "australia": 0
   },
   "NEXTDC": {
    "status": "ok",
-   "total": 12,
-   "australia": 5
+   "total": 14,
+   "australia": 6
   },
   "Presien": {
    "status": "ok",
@@ -172,8 +172,8 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 14,
-   "australia": 8
+   "total": 15,
+   "australia": 9
   },
   "Orro Group": {
    "status": "ok",
@@ -203,25 +203,53 @@
  },
  "newRoles": [
   {
-   "company": "Rokt",
-   "id": "3B82281A97",
-   "title": "Business Development Manager, Rokt Ads - ANZ",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://apply.workable.com/j/3B82281A97"
+   "company": "AirTrunk",
+   "id": "8239846003",
+   "title": "Commercial Manager",
+   "location": "AirTrunk HQ - North Sydney",
+   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8239846003"
   },
   {
-   "company": "Rokt",
-   "id": "6CAB389639",
-   "title": "Customer Success Manager - Rokt Ads - ANZ",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://apply.workable.com/j/6CAB389639"
+   "company": "AirTrunk",
+   "id": "8239848003",
+   "title": "Senior Commercial Manager",
+   "location": "AirTrunk HQ - North Sydney",
+   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8239848003"
   },
   {
-   "company": "Legora",
-   "id": "5f456160-f251-45aa-b930-debee01ede40",
-   "title": "Legal Counsel - Commercial",
-   "location": "Sydney | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/legora/5f456160-f251-45aa-b930-debee01ede40"
+   "company": "Macquarie Technology Group",
+   "id": "d31a0730-865d-4722-826f-fe72c20410ba",
+   "title": "Workday Systems & Payroll Specialist",
+   "location": "2 Market Street, Sydney NSW 2000",
+   "url": "https://jobs.lever.co/macquarietechnologygroup/d31a0730-865d-4722-826f-fe72c20410ba"
+  },
+  {
+   "company": "Anduril Industries",
+   "id": "5331555007",
+   "title": "Director, Business Development, Battlespace Awareness",
+   "location": "Remote",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331555007?gh_jid=5331555007"
+  },
+  {
+   "company": "Cognition",
+   "id": "f55e74f3-2b89-4bf9-8f06-5cd79c4b1369",
+   "title": "Commercial Counsel, Australia & New Zealand",
+   "location": "Sydney | Melbourne | Australia",
+   "url": "https://jobs.ashbyhq.com/cognition/f55e74f3-2b89-4bf9-8f06-5cd79c4b1369"
+  },
+  {
+   "company": "NEXTDC",
+   "id": "744000168627969",
+   "title": "Head of Facility Management",
+   "location": "Sydney, NSW, au",
+   "url": "https://jobs.smartrecruiters.com/NEXTDC/744000168627969"
+  },
+  {
+   "company": "Nuix",
+   "id": "8937764",
+   "title": "Senior Program Manager",
+   "location": "Sydney (AU), Sydney, Australia",
+   "url": "https://careers.nuix.com/jobs/8937764-senior-program-manager"
   }
  ],
  "openIds": {
@@ -254,6 +282,8 @@
    "8237519003",
    "8238362003",
    "8238371003",
+   "8239846003",
+   "8239848003",
    "8241446003"
   ],
   "Deputy": [
@@ -265,7 +295,6 @@
    "1bf319ae-bae8-41d7-80a2-54c004868da8",
    "25250563-f715-4692-b706-e9dacf22e026",
    "831dfe64-8d6c-4b9f-a4a9-081dfbdcf472",
-   "876f51d6-7e6c-410f-8fcb-b5dd31a4c107",
    "a3564d61-af35-487c-ac15-e36ad1aafde2",
    "a3911edb-d50d-4151-af5c-791495e897d3",
    "c415bb14-9895-4e9e-b294-2a66c905561e",
@@ -300,6 +329,7 @@
    "c7f0a69e-a7a7-43d5-9c00-88f1d24b6963",
    "d1fc59be-f2bc-450e-ba4f-e216f9d8f5fa",
    "d2da8d92-a2e2-4702-95b5-02a06d0eb0f3",
+   "d31a0730-865d-4722-826f-fe72c20410ba",
    "e231d96a-44ef-4e02-a952-311272a62954",
    "e6df010f-441e-4061-9799-fc62385d0598",
    "f09fb79a-4e0d-4c3e-a143-ba89d5fab85b"
@@ -369,7 +399,6 @@
    "4748771005",
    "4749344005",
    "4751729005",
-   "4751734005",
    "4751736005",
    "4753857005",
    "4755905005",
@@ -443,7 +472,6 @@
   ],
   "Stripe": [
    "7975725",
-   "8080454",
    "8174148",
    "8175647",
    "8179347",
@@ -569,6 +597,7 @@
    "5329563007",
    "5330587007",
    "5330842007",
+   "5331555007",
    "5331743007"
   ],
   "Cognition": [
@@ -579,7 +608,8 @@
    "8e4c141b-ca44-459d-a842-474f6e090da1",
    "b2228333-0aef-4ca3-806d-9592120fcf29",
    "d8e0593f-b14c-441d-9bb1-40ad007ac6f8",
-   "ef762983-d770-4fd2-9eae-181c9fb787fb"
+   "ef762983-d770-4fd2-9eae-181c9fb787fb",
+   "f55e74f3-2b89-4bf9-8f06-5cd79c4b1369"
   ],
   "Neara": [
    "0b791758-ddc2-4517-9470-1b67e6ddd4c4",
@@ -592,7 +622,6 @@
    "42e1da92-26a4-44ff-87c4-d6295de17fb8",
    "5d5bc539-94cc-46dc-b3cb-8336e03e6378",
    "60d79092-d72f-458b-9eff-73ab9b4adc85",
-   "7000abfd-41d4-4b31-a258-349aaca72707",
    "7542aea3-0d9c-4f22-8727-eeb1b720084c",
    "7e8276c4-3d97-439c-8975-59ccf1884a2d",
    "a6b5875b-5923-4ea9-837d-13fd2a326020",
@@ -619,7 +648,8 @@
    "744000160124819",
    "744000160125310",
    "744000164959439",
-   "744000165175709"
+   "744000165175709",
+   "744000168627969"
   ],
   "Presien": [],
   "Tyro Payments": [
@@ -643,7 +673,8 @@
    "8785751",
    "8817616",
    "8864639",
-   "8886402"
+   "8886402",
+   "8937764"
   ],
   "Orro Group": [
    "8701348",
