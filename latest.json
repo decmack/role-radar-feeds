@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-23T11:40:27+00:00",
- "sydneyDate": "2026-12-23",
+ "generatedAt": "2026-12-23T15:58:52+00:00",
+ "sydneyDate": "2026-12-24",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 7,
+ "newCount": 1,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -43,7 +43,7 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 36,
+   "total": 35,
    "australia": 0
   },
   "PEXA": {
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 727,
+   "total": 728,
    "australia": 18
   },
   "DoorDash": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 316,
+   "total": 317,
    "australia": 6
   },
   "Nebius": {
    "status": "ok",
-   "total": 309,
+   "total": 314,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -133,7 +133,7 @@
   "Anduril Industries": {
    "status": "ok",
    "total": 2651,
-   "australia": 59
+   "australia": 60
   },
   "Cognition": {
    "status": "ok",
@@ -203,53 +203,11 @@
  },
  "newRoles": [
   {
-   "company": "AirTrunk",
-   "id": "8239846003",
-   "title": "Commercial Manager",
-   "location": "AirTrunk HQ - North Sydney",
-   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8239846003"
-  },
-  {
-   "company": "AirTrunk",
-   "id": "8239848003",
-   "title": "Senior Commercial Manager",
-   "location": "AirTrunk HQ - North Sydney",
-   "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8239848003"
-  },
-  {
-   "company": "Macquarie Technology Group",
-   "id": "d31a0730-865d-4722-826f-fe72c20410ba",
-   "title": "Workday Systems & Payroll Specialist",
-   "location": "2 Market Street, Sydney NSW 2000",
-   "url": "https://jobs.lever.co/macquarietechnologygroup/d31a0730-865d-4722-826f-fe72c20410ba"
-  },
-  {
    "company": "Anduril Industries",
-   "id": "5331555007",
-   "title": "Director, Business Development, Battlespace Awareness",
+   "id": "5176753007",
+   "title": "Senior Supplier Industrialization Engineer",
    "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331555007?gh_jid=5331555007"
-  },
-  {
-   "company": "Cognition",
-   "id": "f55e74f3-2b89-4bf9-8f06-5cd79c4b1369",
-   "title": "Commercial Counsel, Australia & New Zealand",
-   "location": "Sydney | Melbourne | Australia",
-   "url": "https://jobs.ashbyhq.com/cognition/f55e74f3-2b89-4bf9-8f06-5cd79c4b1369"
-  },
-  {
-   "company": "NEXTDC",
-   "id": "744000168627969",
-   "title": "Head of Facility Management",
-   "location": "Sydney, NSW, au",
-   "url": "https://jobs.smartrecruiters.com/NEXTDC/744000168627969"
-  },
-  {
-   "company": "Nuix",
-   "id": "8937764",
-   "title": "Senior Program Manager",
-   "location": "Sydney (AU), Sydney, Australia",
-   "url": "https://careers.nuix.com/jobs/8937764-senior-program-manager"
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176753007?gh_jid=5176753007"
   }
  ],
  "openIds": {
@@ -558,6 +516,7 @@
    "5079841007",
    "5161842007",
    "5172478007",
+   "5176753007",
    "5176763007",
    "5176765007",
    "5176778007",
