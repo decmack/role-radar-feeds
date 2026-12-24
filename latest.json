@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T11:45:33+00:00",
- "sydneyDate": "2026-12-24",
+ "generatedAt": "2026-12-24T15:54:27+00:00",
+ "sydneyDate": "2026-12-25",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 2,
+ "newCount": 3,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -83,8 +83,8 @@
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 62,
-   "australia": 20
+   "total": 68,
+   "australia": 23
   },
   "Xero": {
    "status": "ok",
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 725,
+   "total": 724,
    "australia": 18
   },
   "DoorDash": {
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 316,
+   "total": 315,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -203,18 +203,25 @@
  },
  "newRoles": [
   {
-   "company": "Objective Corporation",
-   "id": "80ba7a36-b20d-444d-a640-226a0f05fe73",
-   "title": "Network & Systems Engineer",
-   "location": "Sydney | Wollongong",
-   "url": "https://jobs.lever.co/objective/80ba7a36-b20d-444d-a640-226a0f05fe73"
+   "company": "CDC Data Centres",
+   "id": "C1243EDC09",
+   "title": "Cybersecurity Technical Lead - SOAR & AI",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/C1243EDC09"
   },
   {
-   "company": "SiteMinder",
-   "id": "910128bc-7b4c-444c-8a8e-669e68a6b267",
-   "title": "Director of FP&A",
-   "location": "Sydney | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/SiteMinder/910128bc-7b4c-444c-8a8e-669e68a6b267"
+   "company": "CDC Data Centres",
+   "id": "026117E496",
+   "title": "ICT Manager, Cybersecurity Operations",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/026117E496"
+  },
+  {
+   "company": "CDC Data Centres",
+   "id": "1AA8D15E14",
+   "title": "ICT Manager, Infrastructure Optimisation",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/1AA8D15E14"
   }
  ],
  "openIds": {
@@ -390,8 +397,10 @@
   ],
   "CDC Data Centres": [
    "01695A4A31",
+   "026117E496",
    "03A880437B",
    "11628F1A69",
+   "1AA8D15E14",
    "3530EDC7A5",
    "521782A7DA",
    "5C34BF3173",
@@ -403,6 +412,7 @@
    "B42D9810BF",
    "B7A4A71774",
    "B9D5078003",
+   "C1243EDC09",
    "C7E86CA821",
    "C982410A4F",
    "D864A113B5",
