@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-23T15:58:52+00:00",
+ "generatedAt": "2026-12-24T11:45:33+00:00",
  "sydneyDate": "2026-12-24",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 1,
+ "newCount": 2,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
-   "total": 70,
-   "australia": 31
+   "total": 68,
+   "australia": 30
   },
   "Deputy": {
    "status": "ok",
@@ -18,13 +18,13 @@
   },
   "Q-CTRL": {
    "status": "ok",
-   "total": 26,
+   "total": 25,
    "australia": 10
   },
   "Objective Corporation": {
    "status": "ok",
-   "total": 10,
-   "australia": 7
+   "total": 11,
+   "australia": 8
   },
   "Macquarie Technology Group": {
    "status": "ok",
@@ -43,8 +43,8 @@
   },
   "SiteMinder": {
    "status": "ok",
-   "total": 35,
-   "australia": 0
+   "total": 34,
+   "australia": 1
   },
   "PEXA": {
    "status": "ok",
@@ -78,17 +78,17 @@
   },
   "Silicon Quantum Computing": {
    "status": "ok",
-   "total": 14,
-   "australia": 14
+   "total": 13,
+   "australia": 13
   },
   "CDC Data Centres": {
    "status": "ok",
-   "total": 60,
+   "total": 62,
    "australia": 20
   },
   "Xero": {
    "status": "ok",
-   "total": 116,
+   "total": 117,
    "australia": 20
   },
   "Airbnb": {
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 728,
+   "total": 725,
    "australia": 18
   },
   "DoorDash": {
@@ -108,8 +108,8 @@
   },
   "Block": {
    "status": "ok",
-   "total": 176,
-   "australia": 12
+   "total": 174,
+   "australia": 10
   },
   "Haast": {
    "status": "ok",
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 317,
+   "total": 320,
    "australia": 6
   },
   "Nebius": {
    "status": "ok",
-   "total": 314,
+   "total": 316,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2651,
+   "total": 2650,
    "australia": 60
   },
   "Cognition": {
@@ -142,8 +142,8 @@
   },
   "Neara": {
    "status": "ok",
-   "total": 47,
-   "australia": 16
+   "total": 45,
+   "australia": 15
   },
   "Quantium": {
    "status": "ok",
@@ -152,7 +152,7 @@
   },
   "Lyrebird Health": {
    "status": "ok",
-   "total": 9,
+   "total": 10,
    "australia": 0
   },
   "NEXTDC": {
@@ -172,7 +172,7 @@
   },
   "Nuix": {
    "status": "ok",
-   "total": 15,
+   "total": 16,
    "australia": 9
   },
   "Orro Group": {
@@ -187,7 +187,7 @@
   },
   "Koala": {
    "status": "ok",
-   "total": 10,
+   "total": 11,
    "australia": 2
   },
   "DiUS": {
@@ -203,18 +203,24 @@
  },
  "newRoles": [
   {
-   "company": "Anduril Industries",
-   "id": "5176753007",
-   "title": "Senior Supplier Industrialization Engineer",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176753007?gh_jid=5176753007"
+   "company": "Objective Corporation",
+   "id": "80ba7a36-b20d-444d-a640-226a0f05fe73",
+   "title": "Network & Systems Engineer",
+   "location": "Sydney | Wollongong",
+   "url": "https://jobs.lever.co/objective/80ba7a36-b20d-444d-a640-226a0f05fe73"
+  },
+  {
+   "company": "SiteMinder",
+   "id": "910128bc-7b4c-444c-8a8e-669e68a6b267",
+   "title": "Director of FP&A",
+   "location": "Sydney | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/SiteMinder/910128bc-7b4c-444c-8a8e-669e68a6b267"
   }
  ],
  "openIds": {
   "AirTrunk": [
    "7633479003",
    "7671493003",
-   "7796557003",
    "7983006003",
    "8004119003",
    "8004124003",
@@ -263,6 +269,7 @@
    "101480fe-2381-4843-85e8-f93cb915d894",
    "1271fa98-e7c3-4d05-841e-231cfc25d392",
    "2bd11560-d0a6-4947-89b2-91bfb7a2e097",
+   "80ba7a36-b20d-444d-a640-226a0f05fe73",
    "9b5d194a-fb03-4f16-a6f5-a7112548ca8b",
    "c7568f5f-dc2b-412f-bee0-9b8182f2efb8",
    "c7c8f875-5e32-43af-ae5f-d1107c8a3974",
@@ -300,7 +307,9 @@
    "b1bb11c7-23f0-41b7-9cc8-5180ea6b2d76"
   ],
   "Harrison.ai": [],
-  "SiteMinder": [],
+  "SiteMinder": [
+   "910128bc-7b4c-444c-8a8e-669e68a6b267"
+  ],
   "PEXA": [],
   "Firmus": [
    "5202644008",
@@ -367,7 +376,6 @@
   "Silicon Quantum Computing": [
    "4005048201",
    "4005060201",
-   "4005861201",
    "4005904201",
    "4005906201",
    "4005907201",
@@ -469,13 +477,11 @@
   ],
   "Block": [
    "5183756008",
-   "5317296008",
    "5423707008",
    "5431559008",
    "5467707008",
    "5471298008",
    "5481026008",
-   "5490210008",
    "5493825008",
    "5508144008",
    "5508421008",
@@ -585,8 +591,7 @@
    "7e8276c4-3d97-439c-8975-59ccf1884a2d",
    "a6b5875b-5923-4ea9-837d-13fd2a326020",
    "ac079d90-5bbc-4fb1-8b26-8356cc0a2b29",
-   "b89c5fc1-3997-4a43-bb4e-99f791622742",
-   "e36a2d43-e6fe-442d-b2cc-34a76b76e57d"
+   "b89c5fc1-3997-4a43-bb4e-99f791622742"
   ],
   "Quantium": [
    "4004396201",
