@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T11:40:23+00:00",
- "sydneyDate": "2026-12-25",
+ "generatedAt": "2026-12-25T15:57:38+00:00",
+ "sydneyDate": "2026-12-26",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 1,
+ "newCount": 0,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 315,
+   "total": 316,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -201,15 +201,7 @@
    "australia": 0
   }
  },
- "newRoles": [
-  {
-   "company": "Silicon Quantum Computing",
-   "id": "4005861201",
-   "title": "People Operations Partner",
-   "location": "Sydney",
-   "url": "https://job-boards.anz.greenhouse.io/sqc/jobs/4005861201"
-  }
- ],
+ "newRoles": [],
  "openIds": {
   "AirTrunk": [
    "7633479003",
