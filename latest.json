@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T15:57:38+00:00",
+ "generatedAt": "2026-12-26T11:08:46+00:00",
  "sydneyDate": "2026-12-26",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 0,
+ "newCount": 1,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -118,8 +118,8 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 320,
-   "australia": 6
+   "total": 325,
+   "australia": 7
   },
   "Nebius": {
    "status": "ok",
@@ -201,7 +201,15 @@
    "australia": 0
   }
  },
- "newRoles": [],
+ "newRoles": [
+  {
+   "company": "Legora",
+   "id": "6e0c0546-10bc-46c1-880d-3624230b9795",
+   "title": "Revenue Operations Manager, Field Operations",
+   "location": "Sydney | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/legora/6e0c0546-10bc-46c1-880d-3624230b9795"
+  }
+ ],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -481,6 +489,7 @@
    "045b2b5a-1347-4d37-b1cd-7fe77a60154e",
    "08d0be3f-4212-4627-97d0-b190006a5e33",
    "5f456160-f251-45aa-b930-debee01ede40",
+   "6e0c0546-10bc-46c1-880d-3624230b9795",
    "abc14660-111d-4c03-a86a-a249039dedef",
    "d1ace02b-12d8-4c3e-b0d5-abf90a3906e8",
    "ee5271ac-8205-4f44-983a-f8a4f2385d37"
