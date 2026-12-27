@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T11:17:42+00:00",
- "sydneyDate": "2026-12-27",
+ "generatedAt": "2026-12-27T15:37:42+00:00",
+ "sydneyDate": "2026-12-28",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 721,
+   "total": 722,
    "australia": 18
   },
   "DoorDash": {
