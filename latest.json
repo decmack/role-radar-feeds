@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T13:28:48+00:00",
+ "generatedAt": "2026-12-28T19:24:53+00:00",
  "sydneyDate": "2026-12-29",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 0,
+ "newCount": 1,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -44,7 +44,7 @@
   "SiteMinder": {
    "status": "ok",
    "total": 33,
-   "australia": 1
+   "australia": 2
   },
   "PEXA": {
    "status": "ok",
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 721,
+   "total": 723,
    "australia": 18
   },
   "DoorDash": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2646,
+   "total": 2648,
    "australia": 60
   },
   "Cognition": {
@@ -201,7 +201,15 @@
    "australia": 0
   }
  },
- "newRoles": [],
+ "newRoles": [
+  {
+   "company": "SiteMinder",
+   "id": "a34e20a3-a7cf-4d62-afc1-1122822d388f",
+   "title": "VP Product (AI)",
+   "location": "Sydney | Sydney | New South Wales | Australia",
+   "url": "https://jobs.ashbyhq.com/SiteMinder/a34e20a3-a7cf-4d62-afc1-1122822d388f"
+  }
+ ],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -293,7 +301,8 @@
   ],
   "Harrison.ai": [],
   "SiteMinder": [
-   "910128bc-7b4c-444c-8a8e-669e68a6b267"
+   "910128bc-7b4c-444c-8a8e-669e68a6b267",
+   "a34e20a3-a7cf-4d62-afc1-1122822d388f"
   ],
   "PEXA": [],
   "Firmus": [
