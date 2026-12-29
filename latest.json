@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T19:24:53+00:00",
+ "generatedAt": "2026-12-29T12:52:11+00:00",
  "sydneyDate": "2026-12-29",
  "baseline": false,
  "feedsOk": 38,
@@ -33,7 +33,7 @@
   },
   "SafetyCulture (Mitti)": {
    "status": "ok",
-   "total": 14,
+   "total": 15,
    "australia": 5
   },
   "Harrison.ai": {
@@ -73,7 +73,7 @@
   },
   "Eucalyptus": {
    "status": "ok",
-   "total": 73,
+   "total": 74,
    "australia": 18
   },
   "Silicon Quantum Computing": {
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 723,
+   "total": 720,
    "australia": 18
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 174,
+   "total": 172,
    "australia": 10
   },
   "Haast": {
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 315,
+   "total": 312,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2648,
+   "total": 2642,
    "australia": 60
   },
   "Cognition": {
@@ -157,8 +157,8 @@
   },
   "NEXTDC": {
    "status": "ok",
-   "total": 14,
-   "australia": 6
+   "total": 13,
+   "australia": 5
   },
   "Presien": {
    "status": "ok",
@@ -182,8 +182,8 @@
   },
   "Pet Circle": {
    "status": "ok",
-   "total": 13,
-   "australia": 9
+   "total": 14,
+   "australia": 10
   },
   "Koala": {
    "status": "ok",
@@ -197,17 +197,17 @@
   },
   "Global Switch": {
    "status": "ok",
-   "total": 14,
+   "total": 12,
    "australia": 0
   }
  },
  "newRoles": [
   {
-   "company": "SiteMinder",
-   "id": "a34e20a3-a7cf-4d62-afc1-1122822d388f",
-   "title": "VP Product (AI)",
-   "location": "Sydney | Sydney | New South Wales | Australia",
-   "url": "https://jobs.ashbyhq.com/SiteMinder/a34e20a3-a7cf-4d62-afc1-1122822d388f"
+   "company": "Pet Circle",
+   "id": "8949607",
+   "title": "Head of Business Performance",
+   "location": "Sydney Office, Sydney, Australia",
+   "url": "https://petcircle-1744336448.teamtailor.com/jobs/8949607-head-of-business-performance"
   }
  ],
  "openIds": {
@@ -609,7 +609,6 @@
   "NEXTDC": [
    "744000157981221",
    "744000160124819",
-   "744000160125310",
    "744000164959439",
    "744000165175709",
    "744000168627969"
@@ -653,7 +652,8 @@
    "8857306",
    "8857311",
    "8857415",
-   "8885945"
+   "8885945",
+   "8949607"
   ],
   "Koala": [
    "8612236",
