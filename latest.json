@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T12:52:11+00:00",
- "sydneyDate": "2026-12-29",
+ "generatedAt": "2026-12-29T16:46:03+00:00",
+ "sydneyDate": "2026-12-30",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 720,
+   "total": 719,
    "australia": 18
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 172,
+   "total": 171,
    "australia": 10
   },
   "Haast": {
@@ -123,7 +123,7 @@
   },
   "Nebius": {
    "status": "ok",
-   "total": 312,
+   "total": 313,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -177,8 +177,8 @@
   },
   "Orro Group": {
    "status": "ok",
-   "total": 9,
-   "australia": 3
+   "total": 10,
+   "australia": 4
   },
   "Pet Circle": {
    "status": "ok",
@@ -203,11 +203,11 @@
  },
  "newRoles": [
   {
-   "company": "Pet Circle",
-   "id": "8949607",
-   "title": "Head of Business Performance",
-   "location": "Sydney Office, Sydney, Australia",
-   "url": "https://petcircle-1744336448.teamtailor.com/jobs/8949607-head-of-business-performance"
+   "company": "Orro Group",
+   "id": "8951100",
+   "title": "Network Security Engineer",
+   "location": "Brisbane, Brisbane City, Australia, Melbourne, Sydney HQ, Sydney",
+   "url": "https://orrogroup.teamtailor.com/jobs/8951100-network-security-engineer"
   }
  ],
  "openIds": {
@@ -641,7 +641,8 @@
   "Orro Group": [
    "8701348",
    "8797152",
-   "8858043"
+   "8858043",
+   "8951100"
   ],
   "Pet Circle": [
    "8586986",
