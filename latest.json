@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T16:46:03+00:00",
+ "generatedAt": "2026-12-30T12:01:54+00:00",
  "sydneyDate": "2026-12-30",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
- "newCount": 1,
+ "newCount": 0,
  "feeds": {
   "AirTrunk": {
    "status": "ok",
@@ -93,12 +93,12 @@
   },
   "Airbnb": {
    "status": "ok",
-   "total": 198,
+   "total": 197,
    "australia": 2
   },
   "Stripe": {
    "status": "ok",
-   "total": 719,
+   "total": 720,
    "australia": 18
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 171,
+   "total": 170,
    "australia": 10
   },
   "Haast": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 325,
+   "total": 323,
    "australia": 7
   },
   "Nebius": {
    "status": "ok",
-   "total": 313,
+   "total": 311,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,8 +132,8 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2642,
-   "australia": 60
+   "total": 2640,
+   "australia": 59
   },
   "Cognition": {
    "status": "ok",
@@ -201,15 +201,7 @@
    "australia": 0
   }
  },
- "newRoles": [
-  {
-   "company": "Orro Group",
-   "id": "8951100",
-   "title": "Network Security Engineer",
-   "location": "Brisbane, Brisbane City, Australia, Melbourne, Sydney HQ, Sydney",
-   "url": "https://orrogroup.teamtailor.com/jobs/8951100-network-security-engineer"
-  }
- ],
+ "newRoles": [],
  "openIds": {
   "AirTrunk": [
    "7633479003",
@@ -555,7 +547,6 @@
    "5323790007",
    "5323795007",
    "5323914007",
-   "5324068007",
    "5327739007",
    "5328213007",
    "5329563007",
