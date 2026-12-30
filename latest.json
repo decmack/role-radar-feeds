@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T12:01:54+00:00",
- "sydneyDate": "2026-12-30",
+ "generatedAt": "2026-12-30T16:29:20+00:00",
+ "sydneyDate": "2026-12-31",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 170,
+   "total": 172,
    "australia": 10
   },
   "Haast": {
@@ -118,7 +118,7 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 323,
+   "total": 322,
    "australia": 7
   },
   "Nebius": {
