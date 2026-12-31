@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:29:20+00:00",
+ "generatedAt": "2026-12-31T12:32:24+00:00",
  "sydneyDate": "2026-12-31",
  "baseline": false,
  "feedsOk": 38,
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 720,
+   "total": 717,
    "australia": 18
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 172,
+   "total": 173,
    "australia": 10
   },
   "Haast": {
@@ -118,12 +118,12 @@
   },
   "Legora": {
    "status": "ok",
-   "total": 322,
+   "total": 323,
    "australia": 7
   },
   "Nebius": {
    "status": "ok",
-   "total": 311,
+   "total": 309,
    "australia": 5
   },
   "Cursor (Anysphere)": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2640,
+   "total": 2637,
    "australia": 59
   },
   "Cognition": {
@@ -197,7 +197,7 @@
   },
   "Global Switch": {
    "status": "ok",
-   "total": 12,
+   "total": 11,
    "australia": 0
   }
  },
