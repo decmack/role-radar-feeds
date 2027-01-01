@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T12:59:24+00:00",
- "sydneyDate": "2027-01-01",
+ "generatedAt": "2027-01-01T16:54:53+00:00",
+ "sydneyDate": "2027-01-02",
  "baseline": false,
  "feedsOk": 38,
  "feedsTotal": 39,
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 173,
+   "total": 172,
    "australia": 10
   },
   "Haast": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2637,
+   "total": 2638,
    "australia": 59
   },
   "Cognition": {
