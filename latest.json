@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T16:54:53+00:00",
+ "generatedAt": "2027-01-02T11:38:28+00:00",
  "sydneyDate": "2027-01-02",
  "baseline": false,
  "feedsOk": 38,
@@ -98,7 +98,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "total": 717,
+   "total": 716,
    "australia": 18
   },
   "DoorDash": {
@@ -108,7 +108,7 @@
   },
   "Block": {
    "status": "ok",
-   "total": 172,
+   "total": 173,
    "australia": 10
   },
   "Haast": {
@@ -132,7 +132,7 @@
   },
   "Anduril Industries": {
    "status": "ok",
-   "total": 2638,
+   "total": 2639,
    "australia": 59
   },
   "Cognition": {
